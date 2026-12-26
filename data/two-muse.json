@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "requests": [
+    {
+      "id": "winreq-1798092245960-f66bf8",
+      "code": "WINREQ-E0736",
+      "criteria": {
+        "category": "all",
+        "keyword": "đầm Tết đỏ freesize",
+        "priceMin": 150000,
+        "priceMax": 320000,
+        "commissionMin": 10,
+        "ratingMin": 3.5,
+        "count": 2,
+        "season": "tet",
+        "note": "Ưu tiên freesize, màu đỏ/kem",
+        "deadline": ""
+      },
+      "status": "returned",
+      "source": "import-result",
+      "createdAt": 1798092245960,
+      "updatedAt": 1798092246018,
+      "history": [
+        {
+          "at": 1798092246018,
+          "event": "Đã trả 2 món"
+        }
+      ],
+      "telegram": {
+        "status": "not-sent",
+        "messageIds": [],
+        "sentAt": null,
+        "error": ""
+      },
+      "bridge": {
+        "resultStatus": "sent",
+        "resultAt": 1798092247798,
+        "error": ""
+      },
+      "result": {
+        "products": [
+          {
+            "id": "win-1798092245960-f6wlnb",
+            "name": "Đầm Tết đỏ freesize",
+            "link": "https://shop.tiktok.com/vn/pdp/1730000000000000001",
+            "price": "249.000đ",
+            "images": [
+              "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAwMCAO+ip1sAAAAASUVORK5CYII="
+            ],
+            "image_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAwMCAO+ip1sAAAAASUVORK5CYII=",
+            "commission_note": "Hoa hồng chưa xác minh (không hiện công khai, Huy kiểm tra trong TikTok Shop trước khi gắn link)",
+            "sold_note": "",
+            "category": "đầm",
+            "foundAt": 1798092245960,
+            "source": "Phòng trao đổi 2 Muse WINREQ-E0736",
+            "image_note": "",
+            "approvalStatus": "pending",
+            "winCode": "WINREQ-E0736",
+            "motionColumnId": null,
+            "orders": [],
+            "exchangeKey": "tiktok-product:1730000000000000001"
+          },
+          {
+            "id": "win-1798092245960-5imzue",
+            "name": "Váy Tết kem",
+            "link": "https://shop.tiktok.com/vn/pdp/1730000000000000002",
+            "price": "219.000đ",
+            "images": [
+              "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAwMCAO+ip1sAAAAASUVORK5CYII="
+            ],
+            "image_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAwMCAO+ip1sAAAAASUVORK5CYII=",
+            "commission_note": "Hoa hồng chưa xác minh (không hiện công khai, Huy kiểm tra trong TikTok Shop trước khi gắn link)",
+            "sold_note": "",
+            "category": "váy",
+            "foundAt": 1798092245960,
+            "source": "Phòng trao đổi 2 Muse WINREQ-E0736",
+            "image_note": "",
+            "approvalStatus": "pending",
+            "winCode": "WINREQ-E0736",
+            "motionColumnId": null,
+            "orders": [],
+            "exchangeKey": "tiktok-product:1730000000000000002"
+          }
+        ],
+        "duplicates": [],
+        "rejected": [],
+        "source": "import gói kết quả",
+        "importedAt": 1798092246018,
+        "addedToWin": 2
+      },
+      "error": ""
+    },
+    {
+      "id": "winreq-1798092243322-5a796c",
+      "code": "WINREQ-20261",
+      "criteria": {
+        "category": "all",
+        "keyword": "sản phẩm làm đẹp chăm sóc cá nhân cầm tay dễ bán, phù hợp cuối năm/Giáng sinh",
+        "priceMin": null,
+        "priceMax": null,
+        "commissionMin": null,
+        "ratingMin": 5,
+        "count": 3,
+        "season": "tet",
+        "note": "Cho kênh TikTok @nha.may.do.xinh “Nhà Máy Đồ Xinh”, người mẫu đứng trong nhà máy cầm sản phẩm giới thiệu, nội dung tiếng Việt cho người Việt xem; 3 sản phẩm khác nhau cùng ngành cho 3 video/ngày. Ưu tiên trước shop/sản phẩm đang hoặc chuẩn bị quảng cáo mạnh; nếu không có món quảng cáo phù hợp thì chọn sản phẩm win dễ ra đơn nhất. Hoa hồng bao nhiêu cũng được, không lọc hoa hồng tối thiểu. Bắt buộc đúng ngành, sao tối thiểu 4.5, dễ cầm giới thiệu trong nhà máy, phù hợp dịp cuối năm/Giáng sinh (thường, không phải đồ Tết), xếp điểm giảm dần. Không trùng món đã gửi/đã tạo, gồm: hộp đựng thực phẩm Deli, nồi chiên không dầu, máy xay tỏi ớt Bear, balo bánh kẹo, sét hộp quà bánh kẹo kèm gấu bông, box bánh kẹo handmade, bó hoa gấu bông YOLO Gifts 1729959794565221080, bó hoa mini YOLO Gifts 1731324216644306648, gấu bông Noel YOLO Gifts 1730648558057392856. Cần kết quả từ 18:00 hôm nay 24/12/2026. Trả về: tên sản phẩm chính xác, tên shop, mã sản phẩm/SKU nếu có, ảnh thật, JSON, giá, số đánh giá, hoa hồng thực tế nếu có, màu/size nếu áp dụng, tình trạng hàng và điểm số; chỉ ghi giá/điểm sao khi có dữ liệu thật, chưa xác minh thì ghi rõ chưa xác minh. Nếu có link TikTok Shop trực tiếp thì gửi link. Nếu không có link trực tiếp, gửi gói tìm lại gồm tên sản phẩm chính xác + tên shop + mã/SKU nếu có + giá + ảnh thật + từ khóa copy dán tìm trên TikTok Shop + link tìm kiếm TikTok Shop theo từ khóa đó để Muse tự tìm bằng nick @nha.may.do.xinh và đối chiếu ảnh/shop/giá.",
+        "deadline": ""
+      },
+      "status": "waiting",
+      "source": "import-request",
+      "createdAt": 1798092243322,
+      "updatedAt": 1798164346450,
+      "history": [
+        {
+          "at": 1798092243322,
+          "event": "Nhận yêu cầu từ bên kia"
+        },
+        {
+          "at": 1798164346450,
+          "event": "Telegram/app gửi lại yêu cầu WINREQ-20261 (chống trùng, không tạo bản sao)"
+        }
+      ],
+      "telegram": {
+        "status": "not-sent",
+        "messageIds": [],
+        "sentAt": null,
+        "error": ""
+      },
+      "bridge": {
+        "requestStatus": "sent",
+        "requestAt": 1798164347982,
+        "error": ""
+      }
+    },
+    {
+      "id": "winreq-1798006305298-58f533",
+      "code": "WINREQ-TEST0",
+      "criteria": {
+        "category": "all",
+        "keyword": "máy xay mini cầm tay",
+        "priceMin": 100000,
+        "priceMax": 500000,
+        "commissionMin": null,
+        "ratingMin": 5,
+        "count": 1,
+        "season": "tet",
+        "note": "TEST THÔI, không phải đơn thật, không đăng bài. Ưu tiên sản phẩm win dễ ra đơn, dễ cầm tay giới thiệu trong video nhà máy, không trùng nồi chiên không dầu và hộp đựng thực phẩm đã test.",
+        "deadline": ""
+      },
+      "status": "waiting",
+      "source": "telegram",
+      "createdAt": 1798006305298,
+      "updatedAt": 1798006305298,
+      "history": [
+        {
+          "at": 1798006305298,
+          "event": "Nhận yêu cầu WINREQ từ Telegram bên kia"
+        }
+      ],
+      "telegram": {
+        "status": "not-sent",
+        "messageIds": [],
+        "sentAt": null,
+        "error": ""
+      },
+      "bridge": {
+        "requestStatus": "sent",
+        "requestAt": 1798006307101,
+        "error": ""
+      }
+    }
+  ],
+  "sentLog": [],
+  "telegramSeen": [
+    "-1005867830549:153:558704754",
+    "-1005867830549:206:558704801"
+  ],
+  "telegramLastCheckAt": 1798164365710
+}

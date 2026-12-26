@@ -1,0 +1,235 @@
+/* v2.0.21 Klinkai Shop — sao chep giao dien klinkai.shop: nen kem/vang,
+   sidebar hep, the trang bo goc lon, vien vang nhat, bong rat nhe. */
+.dbody-klinkai { padding: 0 !important; overflow: hidden; }
+.kl-app { display: flex; height: 100%; min-height: 560px; background: #fff8e8; color: #2d2118;
+  font-family: inherit; }
+.kl-side { width: 76px; flex: 0 0 76px; background: #fff3d6; border-right: 1px solid #f3dfae;
+  display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px 6px; }
+.kl-logo { width: 48px; height: 48px; border-radius: 14px; background: #fff; display: grid;
+  place-items: center; font-size: 26px; box-shadow: 0 2px 10px rgba(160,110,20,.15); }
+.kl-nav { border: 0; background: transparent; cursor: pointer; display: flex; flex-direction: column;
+  align-items: center; gap: 3px; padding: 8px 4px; border-radius: 16px; color: #5b4632; width: 64px; }
+.kl-nav span { font-size: 20px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 999px; }
+.kl-nav small { font-size: 11px; }
+.kl-nav.active span { background: #ffe9a8; }
+.kl-nav.active { font-weight: 700; color: #2d2118; }
+.kl-main { flex: 1; min-width: 0; overflow: auto; padding: 14px 22px 30px; overflow-anchor: none; scroll-behavior: auto; } /* v2.0.21 chong giat nhay cuon */
+.kl-top { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.kl-announce { flex: 1; background: #fff3d6; border: 1px solid #f3dfae; border-radius: 999px;
+  padding: 9px 16px; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kl-balance { background: #fff; border: 1px solid #f3dfae; border-radius: 999px; padding: 7px 14px; font-weight: 700; }
+.kl-top-ic { font-size: 18px; }
+.kl-avatar { width: 34px; height: 34px; border-radius: 50%; background: #ffd95e; display: grid;
+  place-items: center; font-weight: 800; }
+.kl-hero { display: flex; justify-content: space-between; align-items: center; gap: 20px;
+  background: linear-gradient(120deg, #fff3d6, #ffe3ae); border: 1px solid #f3dfae;
+  border-radius: 24px; padding: 34px 36px; min-height: 220px; }
+.kl-hero h1 { font-size: 34px; margin: 0 0 10px; }
+.kl-hero p { color: #6b543c; margin: 0 0 18px; }
+.kl-hero-art { font-size: 84px; }
+.kl-btn { border: 1px solid #ecd28f; background: #fff; color: #2d2118; border-radius: 999px;
+  padding: 9px 18px; cursor: pointer; font-weight: 600; }
+.kl-btn.primary { background: linear-gradient(180deg, #ffe9a8, #ffd95e); border-color: #e8c75a; }
+.kl-btn.big { padding: 13px 26px; font-size: 16px; }
+.kl-btn.small { padding: 6px 14px; font-size: 13px; }
+.kl-btn.wide { width: 100%; }
+.kl-btn:disabled { opacity: .45; cursor: not-allowed; }
+.kl-link { border: 0; background: none; cursor: pointer; font-weight: 700; color: #8a5a00; }
+.kl-round { width: 38px; height: 38px; border-radius: 50%; border: 1px solid #ecd28f;
+  background: #ffd95e; cursor: pointer; font-size: 17px; flex: 0 0 auto; }
+.kl-promptbox { display: flex; gap: 10px; align-items: center; background: #fff;
+  border: 1px solid #f3dfae; border-radius: 22px; padding: 10px 12px 10px 20px; margin: 18px 0 6px; }
+.kl-promptbox input { flex: 1; border: 0; outline: 0; font-size: 15px; background: transparent; min-width: 0; }
+.kl-sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 22px 0 12px; }
+.kl-sec-head h2, .kl-sec { margin: 0; font-size: 20px; }
+.kl-sec { margin: 22px 0 10px; }
+.kl-muted { color: #7a6248; font-size: 13px; }
+.kl-trending { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.kl-tpl { background: #fff; border: 1px solid #f3dfae; border-radius: 18px; padding: 10px;
+  display: flex; flex-direction: column; gap: 6px; }
+.kl-tpl-media { position: relative; aspect-ratio: 3/4; border-radius: 14px; overflow: hidden;
+  background: #fff3d6; display: grid; place-items: center; font-size: 40px; }
+.kl-tpl-media img { width: 100%; height: 100%; object-fit: cover; }
+.kl-hot { position: absolute; top: 8px; left: 8px; background: #e5392c; color: #fff;
+  font-size: 11px; font-weight: 800; border-radius: 999px; padding: 2px 8px; }
+.kl-play { position: absolute; inset: 0; margin: auto; width: 46px; height: 46px; border-radius: 50%;
+  border: 0; background: rgba(255,255,255,.82); cursor: pointer; font-size: 17px; }
+.kl-tpl small { color: #7a6248; }
+.kl-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.kl-pill { border: 1px solid #f3dfae; background: #fff; border-radius: 999px; padding: 7px 15px; cursor: pointer; }
+.kl-pill.active { background: #ffe9a8; font-weight: 700; }
+.kl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.kl-card { background: #fff; border: 1px solid #f3dfae; border-radius: 22px; padding: 18px;
+  box-shadow: 0 2px 12px rgba(160,110,20,.06); }
+.kl-card.maint { opacity: .65; }
+.kl-card-head { display: flex; justify-content: space-between; align-items: flex-start; }
+.kl-model-ic { width: 46px; height: 46px; border-radius: 14px; background: #fff3d6;
+  display: grid; place-items: center; font-size: 22px; flex: 0 0 auto; }
+.kl-badge { background: #fff3d6; border: 1px solid #f3dfae; color: #8a5a00; font-size: 11px;
+  font-weight: 700; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+.kl-badge.maint { background: #ffe1dc; color: #b3261e; }
+.kl-badge.free { background: #dcf5e3; color: #146c2e; }
+.kl-card h3 { margin: 12px 0 6px; font-size: 17px; }
+.kl-card p { color: #7a6248; font-size: 13px; margin: 0 0 14px; min-height: 34px; }
+.kl-card-foot { display: flex; justify-content: space-between; align-items: center; }
+.kl-empty { background: #fff; border: 1px dashed #ecd28f; border-radius: 18px; padding: 22px; color: #6b543c; }
+.kl-title { font-size: 28px; margin: 6px 0 8px; }
+.kl-create-head { display: flex; gap: 14px; align-items: center; margin-bottom: 18px; }
+.kl-plus { width: 48px; height: 48px; border-radius: 14px; background: #ffe9a8;
+  display: grid; place-items: center; font-size: 24px; }
+.kl-create { display: flex; gap: 22px; align-items: flex-start; }
+.kl-create-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.kl-create-side { width: 330px; flex: 0 0 330px; display: flex; flex-direction: column; gap: 14px; }
+.kl-uploads { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.kl-upload { min-height: 105px; border: 2px dashed #e3c47c; border-radius: 22px; background: rgba(255,243,214,.5);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  cursor: pointer; padding: 16px; text-align: center; }
+.kl-upload span { font-size: 28px; }
+.kl-upload small { color: #7a6248; word-break: break-word; }
+.kl-field { display: flex; flex-direction: column; gap: 7px; font-weight: 600; font-size: 14px; }
+.kl-input, .kl-select { border: 1px solid #ecd28f; border-radius: 16px; padding: 11px 15px;
+  background: #fff; font: inherit; color: #2d2118; min-width: 0; }
+.kl-select { border-radius: 16px; background: linear-gradient(180deg, #fff, #fff3d6); cursor: pointer; }
+.kl-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.kl-side-card { background: #fff; border: 1px solid #f3dfae; border-radius: 22px; padding: 18px; margin-bottom: 14px; }
+.kl-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.kl-row.between { justify-content: space-between; }
+.kl-grow { flex: 1; display: flex; flex-direction: column; min-width: 0; text-align: left; }
+.kl-grow small { color: #7a6248; }
+.grow { flex: 1; }
+.kl-note { background: #fff3d6; border-radius: 14px; padding: 10px 14px; }
+.kl-dialog-wrap { position: fixed; inset: 0; background: rgba(45,33,24,.45); z-index: 9999;
+  display: grid; place-items: center; padding: 20px; }
+.kl-dialog { background: #fff; border-radius: 26px; width: min(620px, 96vw); max-height: 88vh;
+  overflow: auto; padding: 22px; }
+.kl-model-row { display: flex; align-items: center; gap: 13px; width: 100%; text-align: left;
+  background: #fff; border: 1px solid #f3dfae; border-radius: 18px; padding: 12px 14px;
+  margin-top: 10px; cursor: pointer; font: inherit; color: #2d2118; }
+.kl-model-row.active { background: #fff3d6; border-color: #e8c75a; }
+.kl-tick { color: #d99a00; font-weight: 900; }
+.kl-jobs { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.kl-job { background: #fff; border: 1px solid #f3dfae; border-radius: 20px; padding: 16px;
+  display: flex; flex-direction: column; gap: 8px; }
+.kl-bar { height: 10px; background: #fff3d6; border-radius: 999px; overflow: hidden; }
+.kl-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ffd95e, #f5a623); border-radius: 999px; }
+.kl-error { color: #b3261e; }
+.kl-watch { margin-top: 18px; display: flex; flex-direction: column; gap: 10px; }
+.kl-watch video { max-width: 420px; width: 100%; border-radius: 18px; background: #000; }
+#kl-toast { display: none; margin-top: 16px; background: #2d2118; color: #fff3d6;
+  border-radius: 14px; padding: 12px 16px; }
+#kl-confirm { display: none; position: fixed; inset: 0; background: rgba(45,33,24,.5);
+  z-index: 10000; place-items: center; }
+#kl-confirm.open { display: grid; }
+.kl-confirm-box { background: #fff; border-radius: 24px; padding: 24px; width: min(460px, 94vw);
+  display: flex; flex-direction: column; gap: 14px; }
+@media (max-width: 900px) {
+  .kl-create { flex-direction: column; }
+  .kl-create-side { width: 100%; flex: none; }
+  .kl-hero { flex-direction: column; align-items: flex-start; }
+}
+/* v2.0.21 logo/ten, hang model, khuyen mai, tab, bang gia, nap */
+.kl-logo-name { font-size: 10px; font-weight: 800; text-align: center; line-height: 1.15; color: #5b4632; }
+.kl-balance, .kl-top-ic, .kl-avatar { cursor: pointer; font: inherit; text-decoration: none; color: #2d2118; }
+button.kl-top-ic { border: 0; background: transparent; }
+.kl-hero { position: relative; }
+.kl-hero-nav { position: absolute; right: 22px; bottom: 16px; display: flex; gap: 10px; align-items: center; }
+.kl-dots { display: flex; gap: 5px; } .kl-dots i { width: 8px; height: 8px; border-radius: 999px; background: #e3c47c; }
+.kl-dots i.on { width: 22px; background: #d99a00; }
+.kl-brands { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.kl-brand { background: #fff; border: 1px solid #f3dfae; border-radius: 16px; padding: 12px; cursor: pointer;
+  display: flex; flex-direction: column; gap: 2px; font: inherit; color: #2d2118; text-align: left; }
+.kl-brand:hover { background: #fff3d6; } .kl-brand small { color: #7a6248; }
+.kl-promo { display: flex; align-items: center; gap: 16px; background: #fff3d6; border: 1px solid #f3dfae;
+  border-radius: 22px; padding: 18px 22px; margin-bottom: 8px; }
+.kl-promo div { flex: 1; } .kl-promo p { margin: 4px 0 0; color: #7a6248; }
+.kl-hot.static { position: static; }
+.kl-tabs { margin: 12px 0 16px; }
+.kl-price-list { display: flex; flex-direction: column; gap: 8px; margin: 14px 0; }
+.kl-price-row { display: flex; justify-content: space-between; gap: 14px; background: #fff;
+  border: 1px solid #f3dfae; border-radius: 14px; padding: 11px 16px; }
+.kl-topup { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; margin: 12px 0; }
+.kl-topup-card { background: #fff8e8; border: 1px solid #f3dfae; border-radius: 16px; padding: 14px;
+  display: flex; flex-direction: column; gap: 3px; }
+.kl-topup-card small { color: #7a6248; }
+.kl-menu-list { display: flex; flex-direction: column; gap: 4px; margin: 10px 0; }
+.kl-menu-list button, .kl-menu-list a { text-align: left; background: none; border: 0; border-bottom: 1px solid #f7e8c3;
+  padding: 11px 4px; font: inherit; color: #2d2118; cursor: pointer; text-decoration: none; font-weight: 600; }
+#kl-result-search, #kl-price-search { width: 100%; margin-bottom: 14px; box-sizing: border-box; }
+
+/* v2.0.24 cot phai Tao video min y het Klinkai: the trang bo goc mem,
+   nut Tao video vang kem (khong xanh teal cua CSS chung), chu vua du */
+.kl-app button.kl-btn.primary, .kl-app a.kl-btn.primary {
+  background: linear-gradient(180deg, #ffedb3, #ffd95e) !important;
+  color: #4a3418 !important; border: 1px solid #e8c75a !important;
+  box-shadow: 0 4px 14px rgba(217,154,0,.18) !important; }
+.kl-app button.kl-btn.primary:hover { background: linear-gradient(180deg, #fff3c4, #ffe07a) !important; }
+.kl-create-side { position: sticky; top: 8px; gap: 12px; }
+.kl-side-card { border-radius: 24px; padding: 18px 20px; margin-bottom: 0;
+  box-shadow: 0 2px 12px rgba(160,110,20,.06); }
+.kl-side-label { display: block; color: #a07c4f; font-size: 12px; margin-bottom: 6px; }
+.kl-model-name b { font-size: 16px; line-height: 1.35; }
+.kl-model-meta { margin-top: 10px; gap: 8px; }
+.kl-model-meta .kl-muted { font-size: 12.5px; }
+.kl-balance-card { font-size: 14.5px; }
+.kl-balance-card small { display: block; margin-top: 6px; }
+.kl-create-btn { border-radius: 999px; padding: 14px 20px; font-size: 15.5px; font-weight: 700; }
+.kl-create-btn .vnd-note { font-size: .8em; }
+.kl-side-note { text-align: center; font-size: 12px; margin: 2px 8px 0; line-height: 1.5; }
+
+.kl-share-empty{grid-column:1/-1;text-align:center;padding:28px 22px}
+.kl-share-empty b{font-size:16px}
+.kl-share-empty p{color:#7a6248;margin:8px 0 14px}
+
+/* Huy 25/12/2026: preview anh/video/audio that ngay trong tung o slot,
+   o link TikTok co nut Lay video + trang thai dang tai/da tai/loi ro.
+   Moi phan tu nam trong luong thuong, khong chong len nhau. */
+.kl-upload-wrap { border: 2px dashed #e3c47c; border-radius: 22px; background: rgba(255,243,214,.5);
+  padding: 14px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.kl-upload-head { display: flex; flex-direction: column; gap: 2px; }
+.kl-upload-head b { font-size: 15px; }
+.kl-upload-head small { color: #7a6248; }
+.kl-file-preview { background: #fff; border: 1px solid #f3dfae; border-radius: 16px;
+  padding: 10px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.kl-file-media { width: 100%; max-height: 320px; object-fit: contain; border-radius: 12px;
+  background: #1c140d; display: block; }
+img.kl-file-media { background: #fff8e8; }
+.kl-file-audio { width: 100%; display: block; }
+.kl-file-meta { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.kl-file-meta b { font-size: 13.5px; word-break: break-all; }
+.kl-file-meta small { color: #7a6248; }
+.kl-file-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.kl-file-replace { cursor: pointer; display: inline-flex; align-items: center; }
+.kl-file-del { color: #b3261e; border-color: #f0b8b2; }
+.kl-upload-add { min-height: 84px; border-style: dashed; }
+.kl-upload-add.has-file { min-height: 64px; padding: 10px; }
+.kl-tiktok-field { gap: 8px; }
+.kl-tiktok-row { display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; }
+.kl-tiktok-row .kl-input { flex: 1 1 260px; min-width: 0; }
+.kl-tiktok-row .kl-btn { flex: 0 0 auto; }
+.kl-tiktok-status { border: 1px solid #f3dfae; background: #fff; border-radius: 14px;
+  padding: 10px 14px; font-size: 13.5px; line-height: 1.55; color: #6b543c;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.kl-tiktok-status.ok { background: #e9f8ee; border-color: #a9dcbb; color: #146c2e; display: block; }
+.kl-tiktok-status.error { background: #fff1f0; border-color: #f0b8b2; color: #8c1d18; display: block; }
+.kl-tiktok-status.loading { background: #fff6dd; border-color: #ecd28f; color: #6b4e00; }
+.kl-spinner { width: 18px; height: 18px; flex: 0 0 18px; border-radius: 50%;
+  border: 3px solid #ecd28f; border-top-color: #d99a00; animation: kl-spin .8s linear infinite; }
+@keyframes kl-spin { to { transform: rotate(360deg); } }
+.kl-tiktok-bar { flex: 1 1 120px; height: 8px; border-radius: 999px; background: #f7e8c3;
+  overflow: hidden; position: relative; }
+.kl-tiktok-bar i { position: absolute; top: 0; bottom: 0; width: 40%; border-radius: 999px;
+  background: linear-gradient(90deg, #ffd95e, #f5a623); animation: kl-slide 1.2s ease-in-out infinite alternate; }
+@keyframes kl-slide { from { left: 0; } to { left: 60%; } }
+@media (max-width: 640px) {
+  .kl-uploads { grid-template-columns: 1fr; }
+  .kl-file-media { max-height: 260px; }
+  .kl-tiktok-row .kl-btn { flex: 1 1 100%; }
+}
+
+/* Lua chon tung model: ghi chu chiem ca hang, dropdown mau theo tung o */
+.kl-opt-note { grid-column: 1 / -1; margin: 0; }
+.kl-opts .kl-field:nth-child(3n+1) .kl-select { background: linear-gradient(180deg, #fff, #fff3d6); border-color: #ecd28f; }
+.kl-opts .kl-field:nth-child(3n+2) .kl-select { background: linear-gradient(180deg, #fff, #e3f2e4); border-color: #a9d3ae; }
+.kl-opts .kl-field:nth-child(3n) .kl-select { background: linear-gradient(180deg, #fff, #e2ecfb); border-color: #a9c4e8; }
+.kl-opts .kl-select { width: 100%; min-height: 46px; font-size: 15px; }
+@media (max-width: 640px) { .kl-opts { grid-template-columns: 1fr; } }

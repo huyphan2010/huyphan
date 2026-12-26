@@ -1,0 +1,6 @@
+Chỉnh sửa video (OpenReel) trong Văn Phòng AI 3D
+Nguồn: https://github.com/Augani/openreel-video
+Commit đóng gói: d2b96d6e331c154eb86ddc9bb6a5527d6205874c
+Giấy phép: MIT — xem LICENSE-OpenReel-MIT.txt trong thư mục này.
+Copyright (c) 2024-2026 Augustus Otu and Contributors
+Module chạy local trên máy Huy, không upload cloud, không watermark.

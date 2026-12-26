@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Văn Phòng AI 3D — v2.0.38</title>
+<link rel="icon" type="image/png" href="assets/ai-muse-studio-icon.png">
+<link rel="stylesheet" href="style.css?v=2.0.38">
+<link rel="stylesheet" href="phase7.css?v=2.0.38">
+<link rel="stylesheet" href="two-muse.css?v=2.0.38">
+<link rel="stylesheet" href="klinkai.css?v=2.0.38">
+<link rel="stylesheet" href="home-tiles.css?v=2.0.38">
+<link rel="stylesheet" href="nov-app.css?v=2.0.38">
+</head>
+<body>
+<div id="scene"></div>
+<div id="labels"></div>
+
+<header id="topbar">
+  <div class="brand">
+    <div class="brand-icon">🏢</div>
+    <div>
+      <div class="brand-name">Văn Phòng AI 3D</div>
+      <div class="brand-sub">Phase 7 · v2.0.38 · tự phối hợp · lịch · doanh thu · đề xuất · Muse tự duyệt</div>
+    </div>
+  </div>
+  <nav class="top-actions">
+    <button id="btn-board" type="button">📋 Bảng việc</button>
+    <button id="btn-hire" type="button">🧑‍💼 Tuyển nhân viên</button>
+    <button id="btn-assign-general" type="button">➕ Giao việc chung</button>
+    <button id="btn-meeting" type="button">🗣️ Họp chung</button>
+    <button id="btn-chat" type="button">💬 Phòng chatbot</button>
+    <button id="btn-media" type="button">🎬 Kho video</button>
+    <button id="btn-trend" type="button">🔥 Bắt trend <span id="trend-top-badge" class="top-badge" hidden>0</span></button>
+    <button id="btn-motion" type="button">🎬 Motion Control</button>
+    <button id="btn-replace" type="button">🧡 Muse của huy 1</button>
+    <button id="btn-win" type="button">🛍 Sản phẩm win <span id="win-top-badge" class="top-badge" hidden>0</span></button>
+    <button id="btn-settings" type="button">⚙️ Cài đặt AI</button>
+    <button id="btn-desktop" type="button">🖥 Máy tính Giám đốc</button>
+    <button id="btn-reset-view" type="button">🎥 Về góc nhìn gốc</button>
+    <button id="btn-fps" type="button" title="Bật/tắt đồng hồ khung hình (FPS) để xem máy đang chạy bao nhiêu khung hình/giây khi kéo văn phòng">📈 FPS</button>
+    <button id="btn-shutdown-app" type="button" title="Tắt server app sạch">⏻ Tắt app</button>
+  </nav>
+</header>
+
+<div id="fps-meter" title="Khung hình/giây thực tế của văn phòng 3D trên máy này. Kéo trái/phải để xem FPS khi kéo. Bấm nút 📈 FPS trên thanh trên để ẩn/hiện.">-- FPS</div>
+<div id="conn-banner" hidden>🔴 Mất kết nối với app — bấm đúp Mo-Van-Phong-AI-3D.bat để mở lại (console chạy thu nhỏ ở nền), app sẽ tự nối lại.</div>
+
+<!-- Phase 5: thanh chọn góc cam -->
+<nav id="cam-bar" aria-label="Chọn góc nhìn">
+  <button type="button" class="cam-btn active" data-cam="overview">🏢 Toàn cảnh <kbd>1</kbd></button>
+  <button type="button" class="cam-btn" data-cam="first">👁 Thứ nhất <kbd>2</kbd></button>
+  <button type="button" class="cam-btn" data-cam="third">🎥 Thứ ba <kbd>3</kbd></button>
+  <button type="button" class="cam-btn" data-cam="cctv">📹 Camera văn phòng <kbd>4</kbd></button>
+  <button type="button" class="cam-btn" data-cam="desktop">🖥 Máy tính <kbd>5</kbd></button>
+</nav>
+<div id="move-controls" hidden>
+  <label class="mouse-sens" title="Chỉnh tốc độ xoay chuột ở góc nhìn thứ nhất / thứ ba">
+    🖱 Tốc độ chuột
+    <input id="mouse-sensitivity" type="range" min="0.3" max="2" step="0.1" value="0.6" aria-label="Tốc độ chuột">
+    <span id="mouse-sensitivity-value">0.6x</span>
+  </label>
+  <button type="button" id="btn-jump" title="Nhảy (phím Space)">⤒ Nhảy</button>
+</div>
+<div id="crosshair" hidden>+</div>
+<div id="interact-prompt" hidden></div>
+
+<!-- Phase 5: lớp hiệu ứng CCTV -->
+<div id="cctv-overlay" hidden>
+  <div class="cctv-scanlines"></div>
+  <div class="cctv-vignette"></div>
+  <div class="cctv-grain"></div>
+  <div class="cctv-tint"></div>
+  <div class="cctv-top">
+    <span class="cctv-rec live">● LIVE · Không lưu</span>
+    <span id="cctv-name">CAM 01 — TOÀN CẢNH</span>
+    <span id="cctv-clock"></span>
+  </div>
+  <div class="cctv-bottom">
+    <div id="cctv-cams"></div>
+    <label class="cctv-toggle"><input type="checkbox" id="cctv-auto"> Tự chuyển cam</label>
+    <label class="cctv-toggle"><input type="checkbox" id="cctv-fx" checked> Hiệu ứng camera</label>
+  </div>
+</div>
+
+<!-- Phase 6: máy tính Giám đốc + trung tâm điều khiển -->
+<div id="desktop" hidden>
+  <div id="desktop-icons"></div>
+  <div id="desktop-windows"></div>
+  <div id="desktop-taskbar">
+    <button type="button" id="desktop-start">👔 Huy OS</button>
+    <div id="desktop-tasks"></div>
+    <span id="desktop-social-badge" hidden></span>
+    <span id="desktop-clock"></span>
+    <button type="button" id="desktop-close">🏢 Về văn phòng</button>
+  </div>
+</div>
+<div id="hint">Kéo chuột để xoay · lăn chuột để zoom · bấm vào nhân viên để giao việc</div>
+<div id="toast" hidden></div>
+
+<!-- Panel Bắt trend TikTok -->
+<aside id="trend-panel" hidden>
+  <button class="panel-close" id="trend-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2>🔥 Bắt trend TikTok</h2>
+  <p class="staff-desc">Nhân viên luôn tìm nhạc đang hot, điệu nhảy và mẫu video thời trang nữ từ nguồn công khai, rồi gợi ý vào đây và máy tính Giám đốc. Không cần nick/mật khẩu TikTok, không bịa link/trend.</p>
+  <div id="trend-body"></div>
+</aside>
+
+<!-- Panel Motion Control -->
+<aside id="motion-panel" hidden>
+  <button class="panel-close" id="motion-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2>🎬 Motion Control</h2>
+  <p class="staff-desc">Cho ảnh mẫu tham chiếu + link video TikTok, nhân viên tự tải video mẫu không logo, giữ khuôn mặt/trang phục/background rõ nét của ảnh mẫu, chỉ lấy chuyển động + nhạc gốc, kết thúc nhìn thẳng camera. Xong giao Tiếp nhận video.</p>
+  <div id="motion-body"></div>
+</aside>
+<!-- Panel Sản phẩm win -->
+<aside id="win-panel" hidden>
+  <button class="panel-close" id="win-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2>🛍 Sản phẩm win</h2>
+  <p class="staff-desc">Nhân viên tìm công khai thời trang nữ đúng tiêu chí, gửi tên + link + ảnh thật vào máy tính Giám đốc.</p>
+  <div id="win-body"></div>
+</aside>
+
+<!-- Panel Phân tích & Thay mẫu -->
+<aside id="replace-panel" hidden>
+  <button class="panel-close" id="replace-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2>🧡 Muse của huy 1</h2>
+  <p class="staff-desc">Trợ lý chính của Giám đốc, phụ trách Phân tích &amp; Thay mẫu video. Gửi ảnh mẫu + video/link TikTok, em trích khung hình thật để phân tích rồi dừng chờ Huy duyệt mới tạo video thay chỉ người mẫu/trang phục, giữ nguyên ánh sáng/hiệu ứng/background/chuyển cảnh/góc máy/nhạc.</p>
+  <div id="replace-body"></div>
+</aside>
+
+<!-- Panel nhân viên -->
+<aside id="staff-panel" hidden>
+  <button class="panel-close" id="staff-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <div class="staff-head">
+    <div class="staff-avatar" id="staff-avatar">🙂</div>
+    <div>
+      <h2 id="staff-name">Nhân viên</h2>
+      <div id="staff-status" class="staff-status">Đang rảnh</div>
+    </div>
+  </div>
+  <p id="staff-desc" class="staff-desc"></p>
+
+  <form id="assign-form">
+    <label for="assign-title">Giao việc mới</label>
+    <input id="assign-title" type="text" maxlength="200" placeholder="Tên việc, ví dụ: Tìm trend nhạc tuần này" required>
+    <textarea id="assign-note" rows="3" maxlength="8000" placeholder="Ghi chú / dữ liệu đưa cho nhân viên (không bắt buộc). Ví dụ Bắt trend: dán link + mô tả video mẫu."></textarea>
+    <label for="assign-kind">Loại việc</label>
+    <select id="assign-kind">
+      <option value="text" selected>📝 Text (kịch bản, caption, phân tích…)</option>
+      <option value="image">🖼 Tạo ảnh thật</option>
+      <option value="video">🎬 Tạo video thật (qua Muse AccGiaRe)</option>
+    </select>
+    <div id="assign-media-fields" hidden>
+      <label for="assign-media-source">Tạo bằng</label>
+      <select id="assign-media-source">
+        <option value="muse" selected>Muse (AccGiaRe) — ảnh + video, trừ số dư</option>
+        <option value="gemini">Gemini — chỉ tạo ảnh (video Gemini/Veo đã ngừng)</option>
+      </select>
+      <div class="media-grid">
+        <div>
+          <label for="assign-aspect">Tỉ lệ</label>
+          <select id="assign-aspect">
+            <option value="9:16" selected>9:16 dọc</option>
+            <option value="16:9">16:9 ngang</option>
+            <option value="1:1">1:1 vuông</option>
+          </select>
+        </div>
+        <div id="assign-duration-wrap" hidden>
+          <label for="assign-duration">Thời lượng video</label>
+          <select id="assign-duration">
+            <option value="5" selected>5 giây (~0.006B)</option>
+            <option value="8">8 giây (~0.007B)</option>
+            <option value="10">10 giây (~0.007B)</option>
+          </select>
+        </div>
+      </div>
+      <label for="assign-ref">Ảnh tham chiếu (mặt/trang phục, không bắt buộc)</label>
+      <input id="assign-ref" type="file" accept="image/png,image/jpeg,image/webp">
+      <div id="assign-cost" class="cost-note"></div>
+      <p class="staff-desc">Ảnh/video xong sẽ giao cho <b>Tiếp nhận video</b>, lưu ở thư mục <code>ket-qua/</code> và vào cột Chờ duyệt.</p>
+    </div>
+    <label class="check-row"><input id="assign-run-now" type="checkbox" checked> 🤖 Cho AI làm ngay (kết quả vào cột Chờ duyệt)</label>
+    <label class="check-row" id="assign-split-row" hidden><input id="assign-split" type="checkbox"> 🧭 Quản lý chia việc cho cả đội (tự tạo việc nhỏ)</label>
+    <label class="check-row" id="assign-autorun-row" hidden><input id="assign-autorun" type="checkbox" checked> ▶ Việc nhỏ tự chạy luôn sau khi chia</label>
+    <button type="submit" class="primary">Giao việc</button>
+  </form>
+
+  <h3>Việc của nhân viên này</h3>
+  <div id="staff-tasks" class="task-list"></div>
+  <button id="btn-fire" type="button" class="danger-btn">🚪 Sa thải nhân viên này</button>
+</aside>
+
+<!-- Panel tuyển nhân viên -->
+<aside id="hire-panel" hidden>
+  <button class="panel-close" id="hire-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2>🧑‍💼 Tuyển nhân viên mới</h2>
+  <p class="staff-desc" id="hire-note">Nhân viên mới sẽ đi từ sảnh vào bàn trống trong khu bạn chọn. Tối đa 12 nhân viên (8 bàn chính + 4 bàn dự phòng), Giám đốc Huy không tính vào giới hạn này.</p>
+  <form id="hire-form">
+    <label for="hire-name">Tên nhân viên (tên người)</label>
+    <input id="hire-name" type="text" maxlength="60" placeholder="Ví dụ: Lan Anh" required>
+    <label for="hire-desc">Chức vụ / vai trò (hiện dưới tên)</label>
+    <textarea id="hire-desc" rows="2" maxlength="400" placeholder="Ví dụ: Nhận ảnh + video mẫu, tạo video theo chuyển động"></textarea>
+    <label for="hire-zone">Khu vực làm việc</label>
+    <select id="hire-zone">
+      <option value="dieu-hanh">Phòng điều hành</option>
+      <option value="san-pham-win">Sản phẩm win</option>
+      <option value="video" selected>Phòng video</option>
+      <option value="bien-kich">Biên kịch</option>
+      <option value="bat-trend">Bắt trend TikTok</option>
+      <option value="ky-thuat">Phòng kỹ thuật</option>
+      <option value="phong-hop">Phòng họp</option>
+    </select>
+    <label>Màu áo</label>
+    <div id="hire-colors" class="swatches"></div>
+    <label class="check-row"><input id="hire-female" type="checkbox"> Nhân vật nữ (tóc dài, váy)</label>
+    <button type="submit" class="primary">Tuyển vào văn phòng</button>
+  </form>
+  <button id="btn-reset-team" type="button" class="ghost-btn">↩ Khôi phục đội mặc định (8 nhân viên gốc)</button>
+</aside>
+
+<!-- Panel Giám đốc -->
+<aside id="director-panel" hidden>
+  <button class="panel-close" id="director-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <div class="staff-head">
+    <div class="staff-avatar director-avatar" data-chibi-slot="giam-doc">👔</div>
+    <div>
+      <h2>Huy — Giám đốc</h2>
+      <div class="staff-status">Chủ văn phòng · không sa thải được 😄</div>
+    </div>
+  </div>
+  <p class="staff-desc">Tổng quan công việc của cả đội ngay lúc này:</p>
+  <div id="director-stats" class="director-stats"></div>
+  <h3 class="panel-h3">📋 Việc chờ Huy duyệt</h3>
+  <div id="director-review" class="task-list"></div>
+  <div class="director-actions">
+    <button id="director-assign" type="button" class="primary">➕ Giao việc chung (cho Quản lý)</button>
+    <button id="director-meeting" type="button" class="ghost-btn">🗣️ Họp chung cả đội</button>
+    <button id="director-board" type="button" class="ghost-btn">📋 Mở bảng việc</button>
+    <button id="director-media" type="button" class="ghost-btn">🎬 Kho video của Tiếp nhận video</button>
+  </div>
+</aside>
+
+<!-- Panel Cài đặt AI: Gemini | Muse (AccGiaRe) -->
+<aside id="settings-panel" hidden>
+  <button class="panel-close" id="settings-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2>⚙️ Cài đặt AI</h2>
+  <p class="staff-desc">Chọn nhà cung cấp AI cho nhân viên làm việc thật. Đổi qua lại thoải mái:
+    key và model của bên kia vẫn giữ nguyên. Key chỉ lưu trên máy bạn
+    (<code>data/settings.json</code>) và chỉ gửi tới đúng nhà cung cấp khi nhân viên làm việc.</p>
+  <section id="connections-status-section" class="muse-keys-section">
+    <h3>🩺 Trạng thái kết nối ngoài (tự cập nhật 30 giây)</h3>
+    <p class="staff-desc">AccGiaRe, Gemini, Telegram, cầu nối kvdb, Nov số dư/giọng/Motion/bán hàng:
+    app tự kiểm tra lại mỗi <b>30 giây</b> khi panel này đang hiện, chỉ đọc trạng thái
+    (không tạo nội dung, không tốn Credit/token). Lỗi mạng ghi rõ chưa kiểm tra được.</p>
+    <div id="connections-status-line" class="key-state balance">Đang kiểm tra trạng thái kết nối…</div>
+    <div id="connections-status-list" class="muse-keys-list"></div>
+    <div class="settings-actions">
+      <button type="button" class="ghost-btn inline" id="btn-connections-refresh">↻ Kiểm tra lại tất cả kết nối</button>
+    </div>
+  </section>
+  <hr>
+  <div class="provider-choice" role="radiogroup" aria-label="Nhà cung cấp AI">
+    <label class="provider-card" id="provider-card-gemini">
+      <input type="radio" name="ai-provider" value="gemini" checked>
+      <span class="provider-name">Gemini</span>
+      <span class="provider-note">Google chính thức · model Flash thường có hạn mức miễn phí, tính theo quota/billing tài khoản Google của bạn</span>
+      <span class="provider-key" id="provider-key-gemini">Chưa lưu key</span>
+    </label>
+    <label class="provider-card" id="provider-card-muse">
+      <input type="radio" name="ai-provider" value="muse">
+      <span class="provider-name">Muse (AccGiaRe)</span>
+      <span class="provider-note">Bên thứ ba · key sk-muse- · trừ số dư token theo lượt</span>
+      <span class="provider-key" id="provider-key-muse">Chưa lưu key</span>
+    </label>
+  </div>
+  <p class="staff-desc" id="settings-desc"></p>
+  <div id="settings-key-state" class="key-state">Chưa có API key</div>
+  <div id="settings-balance" class="key-state balance" hidden></div>
+  <form id="settings-form">
+    <label for="settings-key" id="settings-key-label">Gemini API key</label>
+    <input id="settings-key" type="password" autocomplete="off" placeholder="Dán API key vào đây — app tự lưu ngay (để trống = giữ key cũ)">
+    <label for="settings-model">Model</label>
+    <div class="model-row">
+      <input id="settings-model" type="text" placeholder="gemini-3.5-flash">
+      <button id="btn-load-models" type="button" class="ghost-btn inline">Lấy danh sách model</button>
+    </div>
+    <select id="settings-model-list" hidden></select>
+    <div class="settings-actions">
+      <button type="submit" class="primary">💾 Lưu cài đặt</button>
+      <button id="btn-test-key" type="button" class="ghost-btn inline">🔌 Kiểm tra kết nối</button>
+      <button id="btn-delete-key" type="button" class="danger-btn inline">🗑 Xóa API key</button>
+    </div>
+  </form>
+  <div id="settings-result" class="settings-result" hidden></div>
+  <section id="muse-keys-section" class="muse-keys-section">
+    <h3>🔑 Gộp chung nhiều key AccGiaRe</h3>
+    <p class="staff-desc">Thêm nhiều key, app <b>ưu tiên key ít token nhất trước</b> để dùng hết,
+    chia luồng theo trần mềm từng key; key hết token hoặc lỗi chắc chắn chưa trừ thì
+    <b>tự chuyển key còn token</b>. Timeout/lỗi mơ hồ không chuyển key để <b>không trừ trùng</b>;
+    job đã tạo luôn poll/khôi phục đúng key đã tạo. Key chỉ lưu trên máy Huy, chỉ hiện 4 ký tự cuối.</p>
+    <div id="muse-keys-total" class="key-state balance">Chưa có key AccGiaRe</div>
+    <div id="muse-keys-list" class="muse-keys-list"></div>
+    <label for="muse-key-label">Tên gọi key mới (tùy chọn)</label>
+    <input id="muse-key-label" type="text" placeholder="Ví dụ: Key phụ 1">
+    <label for="muse-key-new">Key AccGiaRe mới — sk-muse-…</label>
+    <input id="muse-key-new" type="password" autocomplete="off" placeholder="Dán key sk-muse-… để thêm vào pool">
+    <div class="settings-actions">
+      <button type="button" class="primary" id="btn-add-muse-key">➕ Thêm key vào pool</button>
+      <button type="button" class="ghost-btn inline" id="btn-refresh-muse-keys">↻ Refresh token từng key/tổng</button>
+    </div>
+  </section>
+  <hr>
+  <section id="nov-section" class="muse-keys-section">
+    <h3>🎬 Nov AI — Motion Control + Giọng ElevenLabs</h3>
+    <p class="staff-desc">Model <b>motion-2.6</b> (Kling 2.6, tối đa 13 giây) và <b>motion-3.0</b> (Kling 3.0, 720p):
+    ảnh nhân vật + video mẫu → video chuyển động theo mẫu, cả hai khoảng <b>1.300 Credit/video</b>, chọn từng cột Motion. Lấy key ở trang <b>API Keys</b> trên
+    <a href="https://nov.ai.vn" target="_blank" rel="noopener">nov.ai.vn</a> (nạp Credit rồi tạo key),
+    dán vào đây — key chỉ lưu trên máy Huy, chỉ hiện 4 ký tự cuối, không gửi qua chat.
+    Dùng trong 🎬 Motion Control: chọn nhà cung cấp <b>Nov AI</b> ở từng cột.</p>
+    <div id="nov-key-state" class="key-state balance">Chưa có Nov AI API key</div>
+    <div id="nov-balance" class="key-state balance">💰 Số dư Nov AI: chưa rõ</div>
+    <label for="nov-key">Nov AI API key</label>
+    <input id="nov-key" type="password" autocomplete="off" placeholder="Dán Nov AI API key vào đây (để trống = giữ key cũ)">
+    <div class="settings-actions">
+      <button type="button" class="primary" id="btn-save-nov-key">💾 Lưu key Nov AI</button>
+      <button type="button" class="ghost-btn inline" id="btn-test-nov-key">🔌 Kiểm tra kết nối (không trừ tiền)</button>
+      <button type="button" class="ghost-btn inline" id="btn-refresh-nov-balance">↻ Làm mới số dư Nov</button>
+      <button type="button" class="danger-btn inline" id="btn-delete-nov-key">🗑 Xóa key Nov AI</button>
+    </div>
+    <div id="nov-result" class="settings-result" hidden></div>
+    <h4>🎙️ Giọng Nov ElevenLabs — 40 Credit/1.000 ký tự</h4>
+    <p class="staff-desc">Giọng đọc tiếng Việt (vi) qua Nov AI, tối đa 5.000 ký tự/lượt.
+    Cũng chọn được trong OpenReel (danh sách giọng <b>Nov ElevenLabs</b>) và panel này.
+    Giọng mặc định cũ (nam trầm/nữ thanh AccGiaRe) giữ nguyên, Nov là lựa chọn thêm.</p>
+    <label for="nov-voice-text">Chữ cần đọc</label>
+    <textarea id="nov-voice-text" rows="4" maxlength="5000" placeholder="Nhập lời đọc tiếng Việt…"></textarea>
+    <div class="settings-actions">
+      <label>Giọng <select id="nov-voice-id"></select></label>
+      <label>Mã giọng riêng <input id="nov-voice-custom" placeholder="Để trống = dùng giọng đã chọn"></label>
+      <label>Biến thể <select id="nov-voice-variant">
+        <option value="auto" selected>auto (mặc định)</option><option value="v4">v4</option>
+        <option value="v3">v3</option><option value="multilingual-v2">multilingual-v2</option>
+        <option value="turbo-2-5">turbo-2-5</option><option value="turbo-2">turbo-2</option></select></label>
+    </div>
+    <div id="nov-voice-estimate" class="key-state balance">0 ký tự · khoảng 0 Credit · số dư Nov chưa rõ</div>
+    <div class="settings-actions">
+      <button type="button" class="primary" id="btn-nov-voice-create">🎙️ Tạo giọng Nov ElevenLabs</button>
+    </div>
+    <audio id="nov-voice-audio" controls hidden style="width:100%;max-width:100%"></audio>
+    <div id="nov-voice-result" class="settings-result" hidden></div>
+
+  </section>
+  <hr>
+  <section id="vnd-section">
+    <h3>💱 Quy đổi tiền Việt</h3>
+    <p class="staff-desc">App tự hiện tiền Việt nhỏ gọn cạnh giá/số dư. Klinkai tính theo gói nạp thật
+    (100⚡ = 10.000đ, gói lớn nhất ≈67đ/⚡). Nov/AccGiaRe Huy nhập tỉ giá mình đã nạp, chưa nhập app không hiện.</p>
+    <label for="vnd-nov-rate">Nov AI — tiền Việt / 1 Credit (đ)</label>
+    <input id="vnd-nov-rate" type="number" min="0" step="any" placeholder="Ví dụ: nạp 100.000đ được 1.000 Credit thì nhập 100">
+    <label for="vnd-acc-rate">AccGiaRe — tiền Việt / 1B token (đ)</label>
+    <input id="vnd-acc-rate" type="number" min="0" step="any" placeholder="Ví dụ: nạp 50.000đ được 0,5B thì nhập 100000">
+    <div class="settings-actions">
+      <button type="button" class="primary" id="btn-save-vnd-rates">💾 Lưu tỉ giá tiền Việt</button>
+    </div>
+  </section>
+  <hr>
+  <h3>🚀 Đa luồng API toàn app (tối đa 100)</h3>
+  <label for="api-concurrency">Số luồng API tối đa Huy chọn (1–100)</label>
+  <div class="model-row">
+    <input id="api-concurrency-range" type="range" min="1" max="100" step="1" value="100">
+    <input id="api-concurrency" type="number" min="1" max="100" step="1" value="100">
+  </div>
+  <div id="api-gate-state" class="key-state">Đang chạy 0 luồng · chờ 0 · hiệu dụng 100/100</div>
+  <p class="staff-desc">Áp dụng cho <b>mọi việc API</b>: Thay mẫu, Thay trang phục, Shorts từng đoạn,
+  phân tích, tạo ảnh/video và việc text. Mặc định <b>100 luồng</b> như Huy chốt; kéo xuống nếu muốn nhẹ hơn.
+  Gặp <b>429/5xx/timeout</b> app tự giảm tốc hiệu dụng còn một nửa + chờ backoff rồi tăng dần lại,
+  job đã nhận mã vẫn poll đúng job cũ, lượt chưa nhận mã khôi phục bằng mã chống trùng — không tạo/trừ trùng.</p>
+  <hr>
+  <h3>🎞 Muse của huy 1 — luôn Muse (AccGiaRe)</h3>
+  <p class="staff-desc">Quy tắc cứng của Huy: phần <b>Muse của huy 1</b> luôn dùng <b>Muse (AccGiaRe)</b>
+  viết kịch bản + tạo video + phân tích Thay mẫu, <b>không dùng Gemini</b>. Muse lỗi tạm thời thì app
+  tự thử lại Muse, không tự chuyển Gemini. (Phương Thảo viết kịch bản hằng ngày vẫn bằng Gemini như đã chốt riêng.)</p>
+  <hr>
+  <h3>🧡 Muse tự duyệt ảnh/video kết quả</h3>
+  <label class="trend-toggle"><input type="checkbox" id="auto-review-toggle" checked> Muse (Quản trị viên) tự duyệt kết quả mới — Huy không cần duyệt</label>
+  <p class="staff-desc">Kết quả mới xong, Muse dùng <b>API Muse trong app</b> (AccGiaRe, nhanh — không chờ tab chat)
+  đối chiếu ảnh trang phục + ảnh mẫu/nguồn với ảnh kết quả (video trích khung hình): đúng trang phục,
+  người mẫu/mặt, background, khung hình, không biến dạng thì <b>tự duyệt</b> kèm lý do/điểm đối chiếu.
+  Sai thì báo rõ sai chỗ nào + gợi ý sửa ngay trong kho, không tự duyệt và không tự tạo lại
+  (tạo lại vẫn qua cổng xác nhận chi phí). Mỗi lượt đối chiếu tốn 1 lượt vision API.
+  Thiếu key Muse thì kết quả chờ Muse duyệt, không duyệt bừa, không chuyển Gemini. Tắt công tắc này thì Huy duyệt tay như cũ.</p>
+  <hr>
+  <h3>✍️ Kịch bản hoạt hình hằng ngày — Phương Thảo viết bằng Gemini</h3>
+  <label class="trend-toggle"><input type="checkbox" id="daily-shorts-toggle" checked> Mỗi ngày khi mở máy/mở app, Phương Thảo tự viết 1 kịch bản hoạt hình (Gemini; hôm nay 20/12 test 10 giây, từ mai 2 phút) — không cần Huy duyệt</label>
+  <p class="staff-desc">Phương Thảo đã học kỹ năng <b>Shorts 3D realtoon</b>: truyện gốc, hook 3 giây đầu,
+  nhân vật toon, cảnh/beat theo lời thoại, phụ đề, không brand/logo/tiền thật, giọng nam trầm tốc độ
+  bình thường, render <b>24fps</b>. Kịch bản viết bằng <b>Gemini API</b> (không dùng Muse AccGiaRe cho
+  kịch bản), viết xong tự chuyển Tuấn Kiệt gửi gói SHORTS qua cầu nối (+ Telegram nếu đã cấu hình) để
+  Muse phía tab Shorts render tự động kể cả Huy tắt app sau đó. Mỗi ngày chỉ 1 kịch bản, chống trùng
+  theo ngày. Thiếu key Gemini/lỗi mạng thì app báo tiếng Việt trong app Shorts 3D của Tuấn Kiệt để bấm
+  Thử lại. Tắt công tắc này thì không tự viết nữa.</p>
+  <hr>
+  <h3>🩺 Muse kiểm tra sức khỏe app</h3>
+  <label class="trend-toggle"><input type="checkbox" id="health-check-toggle" checked> Muse kiểm tra sức khỏe app — app tự gửi trạng thái đã lọc (phiên bản, ffmpeg/GPU, job đang chạy/kẹt/lỗi, cầu nối) mỗi 5 phút để Muse kiểm tra mỗi 30 phút và chỉ báo khi có lỗi. Không gửi key/token/mật khẩu/chat ID, không tự tiêu token, không xóa dữ liệu.</label>
+  <p class="staff-desc" id="health-check-state">Đang tải trạng thái gửi…</p>
+  <hr>
+  <h3>📩 Telegram bot văn phòng</h3>
+  <p class="staff-desc">Bot Telegram gửi gói Shorts/IDEA lên kênh và nhận sản phẩm/video kết quả vào app: nhập token bot + chat ID
+  thẳng vào đây (lưu local <code>data/settings.json</code>, chỉ hiện 4 ký tự cuối, tự lưu như key).
+  <b>Tuyệt đối không gửi token qua chat.</b> App gửi gói SHORTS/IDEA bằng sendMessage (chỉ báo thành công khi có message_id), gọi getUpdates nhận tin sản phẩm, file san-pham-win JSON và MP4 Shorts caption chứa mã việc.
+  Bot chỉ đọc được chat/kênh token có quyền đọc; nếu bot chỉ gửi kênh một chiều, chuyển tiếp
+  file JSON/tin vào chat riêng với bot rồi bấm Nhận.</p>
+  <section id="telegram-settings-section" class="telegram-settings">
+  <h3>📩 Bot Telegram (sản phẩm win + Shorts render/chủ đề)</h3>
+  <div id="telegram-state" class="key-state">Chưa lưu token Telegram</div>
+  <label for="telegram-token">Token bot Telegram</label>
+  <input id="telegram-token" type="password" autocomplete="off" placeholder="Dán token bot vào đây — app tự lưu (để trống = giữ token cũ)">
+  <label for="telegram-chat">Chat ID kênh/chat chung (BẮT BUỘC để app gửi được, dạng -100…)</label>
+  <input id="telegram-chat" type="text" autocomplete="off" placeholder="Ví dụ: -1001234567890">
+  <label class="trend-toggle"><input type="checkbox" id="telegram-auto"> Tự kiểm tra Telegram khi app mở</label>
+  <div class="settings-actions">
+    <button type="button" id="btn-telegram-test" class="primary">✉️ Gửi tin kiểm tra Telegram</button>
+    <button type="button" id="btn-telegram-check">📩 Nhận sản phẩm từ Telegram</button>
+  </div>
+  <div id="telegram-test-result" class="settings-result" hidden></div>
+  </section>
+  <hr>
+  <section id="online-worker-section" class="online-worker-settings">
+  <h3>🖥️ Worker online (máy Huy)</h3>
+  <p class="staff-desc">Bản online trên Vercel giao <b>việc nặng</b> (ffmpeg/render) về máy này:
+  app tự hỏi hàng đợi bản online, nhận việc, chạy tại máy Huy rồi gửi kết quả về.
+  Dán <b>URL bản online</b> + <b>token worker</b> (WORKER_TOKEN đã đặt trên Vercel) vào đây —
+  token chỉ lưu trên máy Huy (<code>data/settings.json</code>), chỉ hiện 4 ký tự cuối,
+  <b>tuyệt đối không gửi token qua chat</b>. Worker nhận: echo, ffmpeg-probe (đọc thông tin file), ffmpeg-thumbnail (trích khung hình), ffmpeg-concat (<b>ghép video</b> 2–12 đoạn, cắt thẳng hoặc mờ dần xfade), ffmpeg-convert (<b>chuyển video</b> sang MP4 H.264/AAC đúng khổ/fps). File đầu vào lấy từ bản online (trần 25MB/file) hoặc ket-qua/data trên máy này; kết quả gửi về bản online theo từng phần và cũng giữ trong <code>ket-qua/worker-local/</code>.</p>
+  <div id="online-worker-state" class="key-state">Chưa cấu hình Worker online</div>
+  <label for="online-worker-url">URL bản online</label>
+  <input id="online-worker-url" type="url" autocomplete="off" placeholder="Ví dụ: https://ten-project.vercel.app">
+  <label for="online-worker-token">Token worker</label>
+  <input id="online-worker-token" type="password" autocomplete="off" placeholder="Dán token worker vào đây (để trống = giữ token cũ)">
+  <label class="trend-toggle"><input type="checkbox" id="online-worker-enabled"> Bật Worker online — máy này nhận việc nặng từ bản online khi app đang mở</label>
+  <div class="settings-actions">
+    <button type="button" class="primary" id="btn-online-worker-save">💾 Lưu Worker online</button>
+    <button type="button" class="ghost-btn inline" id="btn-online-worker-test">🔌 Kiểm tra kết nối</button>
+  </div>
+  <div id="online-worker-result" class="settings-result" hidden></div>
+  </section>
+  <hr>
+  <h3>🧹 Dung lượng app — Dọn dẹp</h3>
+  <p class="staff-desc">Thư mục app nặng do khung render/video tích lũy (zip chỉ ~15MB).
+  Mở app <b>Dọn dẹp</b> trên máy tính Giám đốc để xem dung lượng từng phần và dọn khung render cũ/cache an toàn.
+  <b>Tuyệt đối không xóa API key/token/settings.</b></p>
+  <button type="button" class="primary" id="btn-open-cleanup">🧹 Mở app Dọn dẹp</button>
+</aside>
+
+<!-- Panel kết quả công việc -->
+<aside id="result-panel" hidden>
+  <button class="panel-close" id="result-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2 id="result-title">Kết quả công việc</h2>
+  <div id="result-meta" class="staff-status"></div>
+  <div id="result-error" class="result-error" hidden></div>
+  <div id="result-media" class="result-media" hidden></div>
+  <div id="result-body" class="result-body"></div>
+  <div class="result-actions">
+    <button id="result-copy" type="button" class="ghost-btn inline">📋 Copy kết quả</button>
+    <button id="result-download" type="button" class="ghost-btn inline">⬇ Tải .md</button>
+    <button id="result-run" type="button" class="ghost-btn inline" hidden>🤖 Cho làm ngay</button>
+    <button id="result-cancel" type="button" class="ghost-btn inline" hidden>⏹ Hủy chạy</button>
+    <button id="result-approve" type="button" class="primary inline" hidden>✓ Duyệt xong</button>
+    <button id="result-win-bridge" type="button" class="primary inline" hidden>🧡 Mở Sản phẩm win — Gửi Muse thật tìm</button>
+  </div>
+  <form id="redo-form" hidden>
+    <label for="redo-feedback">Góp ý để làm lại</label>
+    <textarea id="redo-feedback" rows="2" maxlength="2000" placeholder="Ví dụ: caption ngắn hơn, thêm 5 hashtag, giọng trẻ trung hơn"></textarea>
+    <button type="submit" class="primary">↩ Làm lại theo góp ý</button>
+  </form>
+  <details id="result-history-wrap" hidden>
+    <summary>Lịch sử các lần làm</summary>
+    <div id="result-history"></div>
+  </details>
+</aside>
+
+<!-- Panel phòng chatbot: trò chuyện trực tiếp Gemini / Muse -->
+<aside id="chat-panel" hidden>
+  <button class="panel-close" id="chat-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2>💬 Phòng chatbot</h2>
+  <div class="chat-tabs" role="tablist" aria-label="Chọn chatbot">
+    <button type="button" class="chat-tab" id="chat-tab-gemini" data-bot="gemini"><span data-chibi-slot="gemini"></span> Gemini</button>
+    <button type="button" class="chat-tab" id="chat-tab-muse" data-bot="muse"><span data-chibi-slot="muse"></span> Muse</button>
+  </div>
+  <div id="chat-model" class="staff-status"></div>
+  <div id="chat-messages" class="chat-messages"></div>
+  <div id="chat-error" class="result-error" hidden></div>
+  <button id="chat-open-settings" type="button" class="ghost-btn" hidden>⚙️ Mở Cài đặt AI để nhập key</button>
+  <div class="chat-media-bar">
+    <button type="button" id="chat-make-video" class="ghost-btn inline">🎬 Tạo video</button>
+    <button type="button" id="chat-make-image" class="ghost-btn inline">🖼 Tạo ảnh</button>
+    <select id="chat-aspect" title="Tỉ lệ ảnh/video">
+      <option value="9:16" selected>9:16</option>
+      <option value="16:9">16:9</option>
+      <option value="1:1">1:1</option>
+    </select>
+    <select id="chat-duration" title="Thời lượng video">
+      <option value="5" selected>5s</option>
+      <option value="8">8s</option>
+      <option value="10">10s</option>
+    </select>
+  </div>
+  <p class="staff-desc chat-media-note">Gõ nội dung muốn tạo vào ô chat rồi bấm 🎬/🖼. Video qua Muse (AccGiaRe), ảnh qua bot đang chọn. Xong sẽ hiện ngay tại đây và giao cho Tiếp nhận video.</p>
+  <p class="staff-desc chat-media-note">🖼 Hỏi bot về ảnh: <b>kéo-thả ảnh vào khung chat</b>, <b>dán Ctrl+V</b> hoặc bấm <b>📎</b> chọn ảnh (tối đa 4 ảnh/tin, mỗi ảnh ≤ 8MB, PNG/JPG/WebP).</p>
+  <div id="chat-attach-preview" class="chat-attach-preview" hidden></div>
+  <form id="chat-form">
+    <button type="button" class="ghost-btn inline chat-attach-btn" id="chat-attach-btn" title="Đính kèm ảnh (tối đa 4 ảnh, mỗi ảnh ≤ 8MB)">📎</button>
+    <input type="file" id="chat-attach-file" accept="image/png,image/jpeg,image/webp" multiple hidden>
+    <textarea id="chat-input" rows="2" maxlength="4000"
+      placeholder="Nhắn tin cho bot… (Enter gửi, Shift+Enter xuống dòng)"></textarea>
+    <button type="submit" class="primary" id="chat-send">Gửi</button>
+  </form>
+  <button id="chat-clear" type="button" class="danger-btn">🗑 Xóa lịch sử chat với bot này</button>
+</aside>
+
+<!-- Nhóm chat chung toàn công ty: Huy + toàn bộ nhân viên + Gemini/Muse -->
+<aside id="company-chat-panel" class="msgr-panel" hidden>
+  <button class="panel-close" id="company-chat-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <div class="msgr-head">
+    <span class="msgr-head-avatars" id="company-avatars"></span>
+    <span class="msgr-head-main"><b>Nhóm chat công ty</b>
+      <small id="company-roster">Huy (Admin) + toàn bộ nhân viên</small></span>
+    <button type="button" class="msgr-info-btn" id="company-info-btn" title="Thông tin nhóm / thành viên / Admin">ⓘ</button>
+  </div>
+  <div id="company-info" class="msgr-info" hidden>
+    <p class="staff-desc">Huy + toàn bộ nhân viên + Gemini/Muse trong một phòng chung.
+      Nhắn chung thì nhân viên liên quan trả lời (tối đa 2 người);
+      gõ <b>@Tên</b> hoặc gọi đúng tên thì người đó bắt buộc trả lời;
+      trả lời trích dẫn tin ai thì người đó đáp. Thả ❤️👍😂 vào tin, bấm ↩ để trả lời.
+      Chỉ tốn key khi Huy gửi tin, mở/xem không tốn.</p>
+    <div id="company-members"></div>
+    <div id="company-settings" class="company-settings"></div>
+    <button id="company-clear" type="button" class="danger-btn">🗑 Xóa lịch sử nhóm chat</button>
+  </div>
+  <div id="company-messages" class="chat-messages msgr-msgs"></div>
+  <div id="company-error" class="result-error" hidden></div>
+  <div id="company-reply-bar" class="msgr-reply-bar" hidden></div>
+  <div id="company-attach-preview" class="chat-attach-preview" hidden></div>
+  <div id="company-suggestions" class="director-suggestions"></div>
+  <form id="company-form" class="msgr-composer">
+    <button type="button" class="msgr-attach" id="company-attach-btn" title="Đính kèm ảnh (kéo-thả/dán Ctrl+V cũng được, tối đa 4 ảnh/tin)">📎</button>
+    <input type="file" id="company-attach-file" accept="image/png,image/jpeg,image/webp" multiple hidden>
+    <textarea id="company-input" rows="1" maxlength="4000"
+      placeholder="Aa · Nhắn chung cho cả công ty… @Tên để hỏi đúng người"></textarea>
+    <button type="submit" class="msgr-send" id="company-send" title="Gửi">➤</button>
+  </form>
+</aside>
+
+<!-- Kho video/ảnh của nhân viên Tiếp nhận video -->
+<aside id="media-panel" hidden>
+  <button class="panel-close" id="media-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  <h2>🎬 Kho video — Tiếp nhận video</h2>
+  <p class="staff-desc">Mọi ảnh/video tạo bằng <b>Gemini</b> và <b>Muse</b> đều giao về đây cho
+    nhân viên <b>Tiếp nhận video</b> kiểm tra và lưu ở thư mục <code>ket-qua/</code> trên máy bạn.</p>
+  <div id="media-summary" class="key-state ok"></div>
+  <div class="replace-receive" data-receive-zone>
+    <b>📥 Nhận video từ Muse thật</b>
+    <p class="staff-status">Muse thật gửi video ở chat → tải file MP4 về máy → chọn hoặc kéo-thả vào đây.
+    Video vào kho của Bảo Trâm (Tiếp nhận video), trạng thái Chờ duyệt.</p>
+    <label class="file-btn">📥 Nhận video từ Muse thật
+      <input type="file" accept="video/mp4,video/quicktime,video/webm" data-receive-real-Muse hidden></label>
+    <span class="file-name">hoặc kéo-thả file MP4 vào khung này</span>
+  </div>
+  <div class="approval-box"><b>📥 Dán kết quả duyệt</b>
+    <p class="staff-status">Dán text mã ĐÃ DUYỆT / ĐÃ BỎ từ tab Quản lý; media duyệt thành Đã duyệt, món bỏ ẩn khỏi chờ duyệt.</p>
+    <textarea data-approval-text rows="3" placeholder="DUYET-ABC12 ĐÃ DUYỆT"></textarea>
+    <button type="button" data-approval-apply>📥 Áp dụng kết quả duyệt</button></div>
+  <div id="media-list" class="media-list"></div>
+</aside>
+
+<!-- Bảng việc Kanban -->
+<section id="board" hidden>
+  <div class="board-head">
+    <h2>📋 Bảng việc</h2>
+    <span class="board-note">🤖 = AI đang làm · kết quả vào cột Chờ duyệt · dữ liệu lưu local trong <code>data/</code></span>
+    <button class="panel-close" id="board-close" type="button" aria-label="Đóng panel" title="Đóng panel (Esc)">✕</button>
+  </div>
+  <div class="board-cols" id="board-cols"></div>
+</section>
+
+<!-- Phóng to ảnh toàn màn hình: bấm ảnh tham chiếu/kết quả/sản phẩm/kho/chat -->
+<div id="lightbox" hidden>
+  <div class="lightbox-bar">
+    <span id="lightbox-title">Ảnh</span>
+    <button type="button" id="lightbox-zoom-out" title="Thu nhỏ">−</button>
+    <span id="lightbox-zoom-label">100%</span>
+    <button type="button" id="lightbox-zoom-in" title="Phóng to">+</button>
+    <button type="button" id="lightbox-reset" title="Về kích thước vừa màn hình">⛶ Vừa màn hình</button>
+    <a id="lightbox-download" download title="Tải ảnh gốc">⬇ Tải ảnh gốc</a>
+    <button type="button" id="lightbox-close" title="Đóng (Esc)">✕</button>
+  </div>
+  <div id="lightbox-stage"><img id="lightbox-img" alt="Ảnh phóng to" draggable="false"></div>
+  <p class="lightbox-hint">Lăn chuột hoặc bấm +/− để phóng to/thu nhỏ · kéo để di chuyển khi đang phóng · nhấp đúp phóng/về vừa · Esc đóng</p>
+</div>
+
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js" } }
+</script>
+<script src="vnd.js?v=2.0.38"></script>
+<script type="module" src="app.js?v=2.0.38"></script>
+<script src="phase7.js?v=2.0.38"></script>
+<script src="two-muse.js?v=2.0.38"></script>
+<script src="klinkai.js?v=2.0.38"></script>
+<script src="nov-app.js?v=2.0.38"></script>
+<script src="home-tiles.js?v=2.0.38"></script>
+</body>
+</html>

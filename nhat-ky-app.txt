@@ -1,0 +1,496 @@
+===== Mo app Mon 12/21/2026  8:58:55.79 - Van Phong AI 3D v1.7.1 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.1 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 10:21:53.30 - Van Phong AI 3D v1.7.3 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.3 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 11:29:17.29 - Van Phong AI 3D v1.7.4 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.4 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 12:02:23.88 - Van Phong AI 3D v1.7.6 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.6 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 12:17:03.62 - Van Phong AI 3D v1.7.6 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.6 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 12:47:10.43 - Van Phong AI 3D v1.7.9 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.9 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 14:08:15.29 - Van Phong AI 3D v1.7.9 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.9 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 14:46:07.50 - Van Phong AI 3D v1.7.9 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.9 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 14:54:43.19 - Van Phong AI 3D v1.7.13 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.18 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 15:04:32.20 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.19 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 15:27:06.55 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.21 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 15:28:20.55 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.22 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 15:44:55.59 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.23 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 16:16:06.52 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.25 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 16:35:48.07 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.27 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 16:42:49.59 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.29 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+===== Mo app Mon 12/21/2026 16:44:15.97 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.29 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Mon 12/21/2026 16:58:53.70 - Van Phong AI 3D v1.7.19 Phase 5 =====
+==============================================
+  VAN PHONG AI 3D v1.7.31 (Phase 5 - goc cam giam doc/CCTV + may tinh giam doc + mang xa hoi mo phong)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026  8:43:48.67 - Van Phong AI 3D v1.8.2 Phase 6 =====
+==============================================
+  VAN PHONG AI 3D v1.8.2 (Phase 6 - trung tam dieu khien toan app + suc khoe Muse + sao luu/khoi phuc)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 10:07:10.76 - Van Phong AI 3D v1.8.2 Phase 6 =====
+==============================================
+  VAN PHONG AI 3D v1.8.2 (Phase 6 - trung tam dieu khien toan app + suc khoe Muse + sao luu/khoi phuc)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 10:13:35.40 - Van Phong AI 3D v1.9.0 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v1.9.0 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 10:42:14.05 - Van Phong AI 3D v1.9.1 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v1.9.1 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 11:05:48.06 - Van Phong AI 3D v1.9.2 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v1.9.2 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 11:38:44.50 - Van Phong AI 3D v1.9.2 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v1.9.2 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 11:43:39.76 - Van Phong AI 3D v1.9.3 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v1.9.3 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 13:19:07.34 - Van Phong AI 3D v1.9.4 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v1.9.4 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 15:02:38.02 - Van Phong AI 3D v1.9.7 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v1.9.7 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 15:15:48.72 - Van Phong AI 3D v1.9.8 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v1.9.8 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Tue 12/22/2026 16:37:54.04 - Van Phong AI 3D v2.0.0 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.0 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026  8:36:10.75 - Van Phong AI 3D v2.0.5 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.5 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026  9:07:13.23 - Van Phong AI 3D v2.0.6 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.6 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026  9:11:28.54 - Van Phong AI 3D v2.0.7 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.7 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026  9:18:45.43 - Van Phong AI 3D v2.0.8 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.8 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026  9:25:21.88 - Van Phong AI 3D v2.0.9 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.9 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026  9:47:43.71 - Van Phong AI 3D v2.0.10 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.10 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026  9:52:12.16 - Van Phong AI 3D v2.0.12 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.12 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026  9:53:56.66 - Van Phong AI 3D v2.0.13 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.13 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 10:07:16.64 - Van Phong AI 3D v2.0.13 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.14 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 10:07:37.99 - Van Phong AI 3D v2.0.13 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.14 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+Nhan lenh tat app tu giao dien, dang tat server sach...
+==============================================
+  VAN PHONG AI 3D v2.0.14 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+Nhan lenh tat app tu giao dien, dang tat server sach...
+==============================================
+  VAN PHONG AI 3D v2.0.14 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 10:09:11.41 - Van Phong AI 3D v2.0.13 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.14 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 10:10:54.70 - Van Phong AI 3D v2.0.13 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.14 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C==============================================
+  VAN PHONG AI 3D v2.0.14 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 10:13:04.51 - Van Phong AI 3D v2.0.15 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.15 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 11:57:56.98 - Van Phong AI 3D v2.0.15 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.15 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+Nhan lenh tat app tu giao dien, dang tat server sach...
+==============================================
+  VAN PHONG AI 3D v2.0.16 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 13:56:42.64 - Van Phong AI 3D v2.0.18 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.18 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 15:30:34.97 - Van Phong AI 3D v2.0.18 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.18 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 16:19:07.24 - Van Phong AI 3D v2.0.20 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.20 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 16:27:16.67 - Van Phong AI 3D v2.0.21 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.21 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 16:34:05.80 - Van Phong AI 3D v2.0.22 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.22 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Wed 12/23/2026 16:47:32.79 - Van Phong AI 3D v2.0.23 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.23 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Thu 12/24/2026 12:58:12.81 - Van Phong AI 3D v2.0.25 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.25 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+===== Mo app Thu 12/24/2026 16:16:50.39 - Van Phong AI 3D v2.0.25 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.25 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+Nhan lenh tat app tu giao dien, dang tat server sach...
+==============================================
+  VAN PHONG AI 3D v2.0.26 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Fri 12/25/2026  9:05:38.39 - Van Phong AI 3D v2.0.27 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.27 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Fri 12/25/2026  9:16:53.20 - Van Phong AI 3D v2.0.28 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.28 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+Nhan lenh tat app tu giao dien, dang tat server sach...
+==============================================
+  VAN PHONG AI 3D v2.0.30 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+Nhan lenh tat app tu giao dien, dang tat server sach...
+==============================================
+  VAN PHONG AI 3D v2.0.31 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Fri 12/25/2026 11:52:38.68 - Van Phong AI 3D v2.0.32 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.32 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C===== Mo app Fri 12/25/2026 13:54:20.53 - Van Phong AI 3D v2.0.33 Phase 7 =====
+==============================================
+  VAN PHONG AI 3D v2.0.33 (Phase 7 - tu phoi hop + lich + doanh thu + de xuat + giong noi + dong bo + Muse tu duyet Bang viec)
+  Mo trinh duyet: http://localhost:4877
+  Du lieu luu tai thu muc data\ (tasks/staff/settings/chats/media/social.json), anh/video ket qua o thu muc ket-qua\
+  API key chi luu tren may nay, chi gui toi dung nha cung cap khi nhan vien lam viec.
+  Tat app bang nut Tat app trong giao dien (cua so nay chay thu nho o nen, log o nhat-ky-app.txt).
+==============================================
+^C

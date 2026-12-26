@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "columns": [
+    {
+      "id": "motion-1797747587871-1b68q0",
+      "createdAt": 1797747587871,
+      "taskIds": [
+        "viec-1798104506329-awkht2",
+        "viec-1798104506329-unrjei",
+        "viec-1797747929871-9ja8q3"
+      ],
+      "status": "done",
+      "error": "",
+      "aspect": "9:16",
+      "duration": 15,
+      "quality": "720p",
+      "count": 1,
+      "updatedAt": 1798165039783,
+      "imageUploadId": "ref-1798104226420-a5mg5q.jpg",
+      "tiktokUrl": "https://vt.tiktok.com/ZSGEqYHTq",
+      "videoUploadId": "motion-video-1798104252110-m45p5c.mp4",
+      "videoTitle": "#xuhuong #trending #thoitrangnu #OOTD ",
+      "videoDuration": 15,
+      "characterId": "",
+      "characterName": "",
+      "outfitItems": [],
+      "outfitUploadIds": [],
+      "note": "",
+      "durationMode": "original",
+      "provider": "muse",
+      "novUpscale": "goc",
+      "novModel": "motion-2.6",
+      "fps": 30,
+      "novMuseMode": "ref",
+      "novForm": {
+        "prompts": [
+          ""
+        ],
+        "firstFrameUploadId": null,
+        "lastFrameUploadId": null,
+        "refImageUploadIds": [],
+        "refVideoUploadIds": [],
+        "refAudioUploadIds": [],
+        "refType": "face",
+        "negativePrompt": "",
+        "styleText": "",
+        "extendLength": 5,
+        "extendStyle": "ai_generate",
+        "audioEnabled": true
+      }
+    }
+  ]
+}

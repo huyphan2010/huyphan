@@ -1,0 +1,3 @@
+Preview thumbnails are single frames from sample videos in doorlessai/stickman-video-director (MIT License).
+Source: https://github.com/doorlessai/stickman-video-director
+Used only as style-picker previews; characters in rendered videos follow Huy's script, drawn in the selected style.

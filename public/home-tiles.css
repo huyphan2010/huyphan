@@ -1,0 +1,66 @@
+/* v2.0.9 Trang chủ ô lớn: mỗi chức năng một ô, dễ nhìn dễ ấn */
+#home-launch{background:#0f766e!important;color:#fff!important;font-size:15px!important;padding:11px 18px!important}
+#home-launch:hover{background:#115e59!important}
+/* v2.0.9: Trang chủ là MÀN HÌNH RIÊNG nền đặc 100% phủ kín viewport,
+   không trong suốt, không lộ cảnh 3D/thanh nút phía sau (lỗi ảnh 09:12) */
+#home-panel{position:fixed;inset:0;z-index:20000;background:#fffbf3;opacity:1;display:none;flex-direction:column;overflow:hidden;font-family:system-ui,"Segoe UI",sans-serif;color:#22303c}
+#home-panel.open{display:flex}
+body.home-open #topbar,body.home-open #scene,body.home-open canvas{visibility:hidden}
+#home-head{display:flex;align-items:center;gap:14px;padding:18px 22px 10px;flex-wrap:wrap;background:#fffbf3;border-bottom:2px solid #e7ddc8;flex:0 0 auto;position:relative;z-index:2}
+#home-actions{margin-left:auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#home-x{border:2px solid #0f766e;cursor:pointer;width:48px;height:48px;border-radius:50%;background:#fff;color:#0f766e;font-size:20px;font-weight:900;line-height:1}
+#home-x:hover{background:#ccfbf1}
+#home-head h2{margin:0;font-size:26px;line-height:1.15}
+#home-head p{margin:3px 0 0;font-size:14.5px;color:#64748b}
+#home-close{margin-left:auto;border:0;cursor:pointer;padding:12px 20px;border-radius:999px;background:#0f766e;color:#fff;font-size:15px;font-weight:800}
+#home-close:hover{background:#115e59}
+#home-body{overflow:auto;padding:12px 22px 24px}
+.home-group{margin:16px 0 10px;font-size:16px;font-weight:900;color:#0f766e;letter-spacing:.02em}
+.home-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:14px}
+.home-tile{border:2px solid #e7ddc8;background:#fff;border-radius:18px;padding:18px 16px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-height:118px;box-shadow:0 6px 18px rgba(60,45,20,.08);font:inherit}
+.home-tile:hover{border-color:#0f766e;transform:translateY(-2px)}
+.home-tile .ht-icon{font-size:34px;line-height:1}
+.home-tile .ht-name{font-size:17.5px;font-weight:900;line-height:1.25}
+.home-tile .ht-desc{font-size:13.5px;line-height:1.4;color:#64748b}
+.home-tile.featured{grid-column:span 2;background:linear-gradient(135deg,#fff3e0,#ffe4c7);border-color:#f59e0b}
+.home-tile.featured .ht-name{font-size:21px}
+.home-tile.c-video{border-top:6px solid #f59e0b}
+.home-tile.c-sale{border-top:6px solid #e11d48}
+.home-tile.c-work{border-top:6px solid #0f766e}
+@media (max-width:900px){.home-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.home-tile.featured{grid-column:span 1}#home-head h2{font-size:21px}}
+
+/* v2.0.9 Dropdown lam lai dep han (Huy 09:21: van xau): bo goc lon 16px,
+   gradient mau theo nhom, mui ten tron rieng, bong mem, hover muot,
+   chu dam ro, khong tran (max-width 100%, chu dai cat gon) */
+select{appearance:none!important;-webkit-appearance:none!important;box-sizing:border-box;max-width:100%;min-height:46px;
+ padding:10px 48px 10px 15px!important;border:2px solid #fb923c!important;border-radius:16px!important;
+ background-repeat:no-repeat!important;background-position:right 8px center,0 0!important;background-size:30px 30px,100% 100%!important;
+ font-size:14.5px!important;font-weight:800!important;line-height:1.3;cursor:pointer;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;
+ box-shadow:0 6px 16px rgba(90,55,10,.13),inset 0 1px 0 rgba(255,255,255,.9);
+ transition:border-color .18s,box-shadow .18s,transform .18s,filter .18s}
+select:hover{transform:translateY(-1px);filter:saturate(1.12);box-shadow:0 10px 22px rgba(90,55,10,.18),inset 0 1px 0 rgba(255,255,255,.95)}
+select:focus{outline:none!important;transform:translateY(-1px)}
+select:active{transform:translateY(0)}
+select:disabled{opacity:.55;cursor:not-allowed;transform:none;filter:grayscale(.3)}
+select option{font-size:14.5px;font-weight:650;padding:9px 12px;color:#22303c;background:#fffdf8}
+select{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2730%27%20height%3D%2730%27%3E%3Ccircle%20cx%3D%2715%27%20cy%3D%2715%27%20r%3D%2714%27%20fill%3D%27%23f97316%27%2F%3E%3Cpath%20d%3D%27M9.5%2012l5.5%205.5L20.5%2012%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E"),linear-gradient(135deg,#fff7ed,#fed7aa)!important;border-color:#fb923c!important;color:#7c2d12!important}
+select:hover{border-color:#f97316!important}
+select:focus{border-color:#f97316!important;box-shadow:0 0 0 4px rgba(249,115,22,.35),0 10px 22px rgba(90,55,10,.16)!important}
+select option:checked{background:#ffedd5;color:#7c2d12;font-weight:900}
+select.dd-sale{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2730%27%20height%3D%2730%27%3E%3Ccircle%20cx%3D%2715%27%20cy%3D%2715%27%20r%3D%2714%27%20fill%3D%27%23e11d48%27%2F%3E%3Cpath%20d%3D%27M9.5%2012l5.5%205.5L20.5%2012%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E"),linear-gradient(135deg,#fff1f2,#fecdd3)!important;border-color:#fb7185!important;color:#881337!important}
+select.dd-sale:hover{border-color:#e11d48!important}
+select.dd-sale:focus{border-color:#e11d48!important;box-shadow:0 0 0 4px rgba(225,29,72,.32),0 10px 22px rgba(90,55,10,.16)!important}
+select.dd-sale option:checked{background:#ffe4e6;color:#881337;font-weight:900}
+select.dd-video{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2730%27%20height%3D%2730%27%3E%3Ccircle%20cx%3D%2715%27%20cy%3D%2715%27%20r%3D%2714%27%20fill%3D%27%239333ea%27%2F%3E%3Cpath%20d%3D%27M9.5%2012l5.5%205.5L20.5%2012%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E"),linear-gradient(135deg,#faf5ff,#e9d5ff)!important;border-color:#c084fc!important;color:#581c87!important}
+select.dd-video:hover{border-color:#9333ea!important}
+select.dd-video:focus{border-color:#9333ea!important;box-shadow:0 0 0 4px rgba(147,51,234,.32),0 10px 22px rgba(90,55,10,.16)!important}
+select.dd-video option:checked{background:#f3e8ff;color:#581c87;font-weight:900}
+select.dd-work{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2730%27%20height%3D%2730%27%3E%3Ccircle%20cx%3D%2715%27%20cy%3D%2715%27%20r%3D%2714%27%20fill%3D%27%230f766e%27%2F%3E%3Cpath%20d%3D%27M9.5%2012l5.5%205.5L20.5%2012%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E"),linear-gradient(135deg,#f0fdfa,#99f6e4)!important;border-color:#2dd4bf!important;color:#134e4a!important}
+select.dd-work:hover{border-color:#0f766e!important}
+select.dd-work:focus{border-color:#0f766e!important;box-shadow:0 0 0 4px rgba(15,118,110,.32),0 10px 22px rgba(90,55,10,.16)!important}
+select.dd-work option:checked{background:#ccfbf1;color:#134e4a;font-weight:900}
+select.dd-voice{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2730%27%20height%3D%2730%27%3E%3Ccircle%20cx%3D%2715%27%20cy%3D%2715%27%20r%3D%2714%27%20fill%3D%27%23d97706%27%2F%3E%3Cpath%20d%3D%27M9.5%2012l5.5%205.5L20.5%2012%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E"),linear-gradient(135deg,#fffbeb,#fde68a)!important;border-color:#fbbf24!important;color:#78350f!important}
+select.dd-voice:hover{border-color:#d97706!important}
+select.dd-voice:focus{border-color:#d97706!important;box-shadow:0 0 0 4px rgba(217,119,6,.35),0 10px 22px rgba(90,55,10,.16)!important}
+select.dd-voice option:checked{background:#fef3c7;color:#78350f;font-weight:900}
+@media (max-width:900px){select{min-height:44px;padding:9px 44px 9px 12px!important;font-size:14px!important}}

@@ -1,0 +1,172 @@
+{
+  "provider": "muse",
+  "gemini": {
+    "apiKey": "AQ.Ab8RN6IR5AueWlizPNz8pXHoZG_i_y39RXZHL2MtPqRC9nA5ew",
+    "model": "gemini-3.5-flash"
+  },
+  "muse": {
+    "apiKey": "sk-muse-b489a432d934242f480816e1e9020d34b97f849f",
+    "model": "muse-spark",
+    "keys": [
+      {
+        "id": "key-29299477bf4f",
+        "label": "Key 2",
+        "apiKey": "sk-muse-b489a432d934242f480816e1e9020d34b97f849f",
+        "balance": {
+          "accountEmail": "",
+          "keyName": "huy",
+          "balanceB": 4.9952,
+          "keyRemainingB": 4.9952,
+          "keyUsedB": 0.3178
+        },
+        "balanceAt": "2026-12-25T10:08:00.687Z",
+        "disabled": false
+      }
+    ],
+    "balance": {
+      "keyRemainingB": 4.9952,
+      "totalB": 4.9952
+    },
+    "balanceAt": "2026-12-25T10:08:00.687Z"
+  },
+  "nov": {
+    "apiKey": "nov_MMKSKBdli1w83WYQgZdRwRVfwNq9cQrS",
+    "model": "motion-2.6",
+    "balanceCredit": 48607,
+    "balanceAt": 1798187637730,
+    "balanceError": ""
+  },
+  "klinkai": {
+    "apiKey": "smk_eIqe5MxH7ThlmGjBjvqEUSlk52lCFPODSUGjQhkN"
+  },
+  "vndRates": {
+    "novPerCredit": null,
+    "accgiarePerB": null
+  },
+  "telegram": {
+    "botToken": "9085010718:AAFKXr3iVi-1ATDSrXqaQfzryUokBYLNI3E",
+    "chatId": "-1005867830549",
+    "autoCheck": true,
+    "offset": 558704829,
+    "seen": [
+      "-1005867830549:4",
+      "-1005867830549:17",
+      "-1005867830549:28",
+      "-1005867830549:34:channel_post:fb6460c6632e",
+      "-1005867830549:36:channel_post:5e0538911317",
+      "-1005867830549:151:channel_post:2f89f8b13cde",
+      "-1005867830549:152:channel_post:ba7bd0013fe1",
+      "-1005867830549:153:channel_post:12d49ba4a79b",
+      "-1005867830549:154:channel_post:5af9a84034bd",
+      "-1005867830549:155:channel_post:4a6a7c2e251a",
+      "-1005867830549:156:channel_post:84d62f16821e",
+      "-1005867830549:157:channel_post:e56349b85468",
+      "-1005867830549:189:channel_post:4aa120d53be3",
+      "-1005867830549:190:channel_post:f04c01e02fe0",
+      "-1005867830549:191:channel_post:3eb416223e9e",
+      "-1005867830549:192:channel_post:3eb416223e9e",
+      "-1005867830549:193:channel_post:9ff966a87f63",
+      "-1005867830549:194:channel_post:434268a121dd",
+      "-1005867830549:195:channel_post:4faaeb61c990",
+      "-1005867830549:196:channel_post:bf3b6532a0aa",
+      "-1005867830549:197:channel_post:9dee56575b9c",
+      "-1005867830549:198:channel_post:e3db85505623",
+      "-1005867830549:199:channel_post:3eb416223e9e",
+      "-1005867830549:200:channel_post:d1156156cbcf",
+      "-1005867830549:201:channel_post:6a480a4795ab",
+      "-1005867830549:206:channel_post:af7604882fa8",
+      "-1005867830549:207:channel_post:72e0c971d515",
+      "-1005867830549:208:channel_post:754f6775917d",
+      "-1005867830549:209:channel_post:984f3888bb27",
+      "-1005867830549:210:channel_post:dca2a4006208",
+      "-1005867830549:211:channel_post:d9f9c05efebd",
+      "-1005867830549:212:channel_post:efd8fdd5deb5",
+      "-1005867830549:213:channel_post:fc3621d02fb4",
+      "-1005867830549:214:channel_post:9eca97cb87d1",
+      "-1005867830549:215:channel_post:4836c758793e",
+      "-1005867830549:216:channel_post:6c44c181d1cd",
+      "-1005867830549:217:channel_post:e1709f35edc4",
+      "-1005867830549:218:channel_post:dd83a951406e",
+      "-1005867830549:219:channel_post:741d7917d570",
+      "-1005867830549:220:channel_post:97e8d1f5fb7e",
+      "-1005867830549:221:channel_post:40b5062866e9",
+      "-1005867830549:222:channel_post:942782e76156",
+      "-1005867830549:223:channel_post:3e69d97e97c3",
+      "-1005867830549:224:channel_post:a334c790cee0",
+      "-1005867830549:225:channel_post:1e4be8c85a2c",
+      "-1005867830549:226:channel_post:5849ca43dfdd",
+      "-1005867830549:227:channel_post:1a67f1fb6830",
+      "-1005867830549:228:channel_post:45effa19b3f2",
+      "-1005867830549:229:channel_post:b0a662fb2590",
+      "-1005867830549:230:channel_post:38599c258d06",
+      "-1005867830549:231:channel_post:ef204da83ead",
+      "-1005867830549:232:channel_post:bd3040ba221c",
+      "-1005867830549:233:channel_post:f7eee4edb911"
+    ]
+  },
+  "autoReview": true,
+  "replaceAnalysisGeminiFallback": false,
+  "dailyShorts": true,
+  "healthCheck": true,
+  "scriptProvider": "muse",
+  "apiConcurrency": 100,
+  "shortsCharacterStyle": {
+    "id": "toon-adult",
+    "label": "Toon người lớn",
+    "desc": "Tỷ lệ người lớn, toon rõ nét (chưa có bộ nhân vật riêng)",
+    "legacyId": null,
+    "assetPack": null,
+    "background": null,
+    "characters": [],
+    "fixedCharacter": false,
+    "characterName": "",
+    "custom": {
+      "hair": "",
+      "face": "",
+      "outfit": "",
+      "mainColor": "#2f6fb2",
+      "accentColor": "#f2c14e",
+      "accessories": "",
+      "notes": ""
+    },
+    "referenceImage": null,
+    "stickman": {
+      "code": "B1",
+      "engine": "code",
+      "label": "Minimal Line Art",
+      "desc": "Nét tối giản đen trắng, điểm đỏ",
+      "accent": "#e11d2e",
+      "bg": "#ffffff",
+      "effect": "minimal",
+      "voice": "Giọng deadpan, bình thản",
+      "sfx": "click, pop tối giản, im lặng có nhịp",
+      "spec": {
+        "character": "giấy ngà nét đen mảnh, đầu tròn thân stick nhỏ, biểu cảm lớn",
+        "background": "giấy trống, vài nét đen, đạo cụ/chữ đỏ, nhiều khoảng trống",
+        "movement": "nét vẽ xuất hiện, đi/chỉ tối giản",
+        "storytelling": "tối giản, chữ và đạo cụ đỏ nhấn ý",
+        "consistency": "Đồng nhất nhân vật mọi cảnh/mọi video cùng bản: tỉ lệ đầu/thân, mặt, tóc, trang phục, tay chân; chỉ đổi biểu cảm/tư thế/hành động/bối cảnh. Nhân vật nhỏ hơn nhà/công trình, bối cảnh 3 lớp xa/giữa/gần, phụ đề nhỏ dưới cùng không che thân, cảnh 2D nhân vật chuyển động thật."
+      },
+      "enabled": false,
+      "localDefault": true,
+      "paidApiDefault": false,
+      "source": "doorlessai/stickman-video-director (MIT) — catalog tích hợp trong app, renderer local tự triển khai"
+    }
+  },
+  "shortsGenre": {
+    "id": "realtoon",
+    "label": "Realtoon thường",
+    "desc": "Hoạt hình 3D realtoon như trước",
+    "captionEn": false,
+    "mainCharacter": null
+  },
+  "shortsSkill": null,
+  "shortsVoice": {
+    "provider": "accgiare",
+    "accVoice": "nam-tram",
+    "novVoice": "c75aa1d0",
+    "custom": "",
+    "variant": "auto",
+    "autoSpendNov": false
+  }
+}

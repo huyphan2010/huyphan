@@ -1,0 +1,271 @@
+/* v1.7.40 Văn Phòng AI: OpenReel dễ ấn hơn — nút/chữ lớn, khoảng cách rõ,
+   thao tác chính nổi bật. Chỉ lớp trình bày, không đổi chức năng editor. */
+button, [role="button"] { cursor: pointer; }
+button:focus-visible, [role="button"]:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #f59e0b !important; outline-offset: 2px !important;
+}
+/* Nút có chữ: to, dễ đọc, dễ bấm */
+button.vpai-big-btn {
+  min-height: 40px !important;
+  padding: 9px 16px !important;
+  font-size: 14.5px !important;
+  font-weight: 650 !important;
+  line-height: 1.25 !important;
+  border-radius: 11px !important;
+  gap: 8px !important;
+}
+button.vpai-big-btn svg { width: 20px !important; height: 20px !important; flex: none; }
+/* Nút chỉ có icon: vùng bấm rộng hơn, icon rõ hơn */
+button.vpai-icon-btn {
+  min-width: 40px !important;
+  min-height: 40px !important;
+  padding: 9px !important;
+  border-radius: 11px !important;
+}
+button.vpai-icon-btn svg { width: 21px !important; height: 21px !important; }
+/* Tab / mục menu / danh sách chọn */
+[role="tab"] {
+  min-height: 42px !important;
+  padding: 10px 15px !important;
+  font-size: 14.5px !important;
+  font-weight: 650 !important;
+}
+[role="menuitem"], [role="option"], [role="menuitemcheckbox"], [role="menuitemradio"] {
+  min-height: 42px !important;
+  padding: 10px 15px !important;
+  font-size: 14.5px !important;
+  gap: 10px !important;
+}
+[role="menuitem"] svg, [role="option"] svg { width: 19px !important; height: 19px !important; }
+/* Ô nhập / chọn / nhãn */
+input:not([type="range"]):not([type="checkbox"]):not([type="radio"]):not([type="color"]),
+select, textarea {
+  min-height: 40px !important;
+  font-size: 14.5px !important;
+  padding: 9px 12px !important;
+  border-radius: 10px !important;
+}
+input[type="checkbox"], input[type="radio"] { width: 20px !important; height: 20px !important; }
+input[type="range"] { height: 28px !important; }
+label { font-size: 14px !important; line-height: 1.45 !important; }
+/* Thao tác chính nổi bật */
+button.vpai-primary-action {
+  background: #f59e0b !important;
+  color: #111827 !important;
+  font-weight: 850 !important;
+  font-size: 15.5px !important;
+  min-height: 46px !important;
+  padding: 11px 20px !important;
+  border: 2px solid #fbbf24 !important;
+  box-shadow: 0 4px 16px rgba(245, 158, 11, .45) !important;
+}
+button.vpai-primary-action:hover { background: #fbbf24 !important; }
+button.vpai-add-action {
+  background: #177245 !important;
+  color: #eafff5 !important;
+  font-weight: 800 !important;
+  border: 2px solid #22c55e !important;
+}
+button.vpai-add-action:hover { background: #1c8a54 !important; }
+/* Hộp xuất MP4 vào kho Bảo Trâm (panel cầu nối Văn Phòng AI): to rõ */
+#vpai-openreel-panel {
+  width: 390px !important;
+  padding: 18px !important;
+  border-radius: 18px !important;
+  font-size: 15.5px !important;
+}
+#vpai-openreel-panel b { font-size: 19px !important; }
+#vpai-openreel-panel select {
+  padding: 13px !important; font-size: 15.5px !important; margin: 13px 0 !important;
+}
+#vpai-openreel-panel button {
+  padding: 16px !important; font-size: 17.5px !important; font-weight: 850 !important;
+  border-radius: 14px !important;
+}
+#vpai-openreel-panel small { font-size: 13.5px !important; line-height: 1.55 !important; }
+#vpai-openreel-status { font-size: 15px !important; line-height: 1.5 !important; }
+#vpai-openreel-track { height: 14px !important; }
+
+/* Thanh menu trên cùng: chữ lớn nhưng không chồng nhau, cuộn ngang khi hẹp */
+button.vpai-menu-btn {
+  min-height: 42px !important; padding: 9px 13px !important;
+  font-size: 15px !important; white-space: nowrap !important; flex: none !important;
+}
+/* Gom nhóm công cụ/tab rõ: tab đang chọn nổi bật, khoảng cách nhóm rõ */
+[role="tablist"] { gap: 8px !important; }
+[role="tab"][aria-selected="true"], [role="tab"][data-state="active"] {
+  background: #177245 !important; color: #eafff5 !important;
+  box-shadow: inset 0 -3px 0 #ffd166 !important;
+}
+[role="toolbar"] { gap: 8px !important; }
+/* Timeline + preview: nhãn/chữ thước thời gian lớn, dễ đọc */
+[class*="timeline" i] { font-size: 13.5px !important; }
+[class*="timeline" i] button { min-height: 38px !important; }
+video, canvas { max-width: 100%; }
+/* Nút ẩn/hiện hộp xuất Văn Phòng AI ở dưới */
+#vpai-panel-toggle {
+  position: fixed; right: 14px; bottom: 14px; z-index: 2147483001;
+  min-height: 48px; padding: 11px 18px; border: 2px solid #fbbf24; border-radius: 14px;
+  background: #111827; color: #ffd166; font-size: 15.5px; font-weight: 850; cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0,0,0,.45);
+}
+#vpai-panel-toggle:hover { background: #1f2937; }
+body.vpai-panel-open #vpai-panel-toggle { bottom: auto; }
+#vpai-openreel-panel { bottom: 76px !important; max-height: calc(100vh - 110px); overflow-y: auto; }
+#vpai-ai-edit { margin-top: 14px; border-top: 2px solid rgba(255,209,102,.5); padding-top: 12px; display: grid; gap: 9px; }
+#vpai-ai-edit h4 { margin: 0; font-size: 18px; }
+#vpai-ai-edit p { margin: 0; font-size: 14px; line-height: 1.55; color: #e5e7eb; }
+#vpai-ai-list { display: grid; gap: 6px; max-height: 170px; overflow-y: auto; }
+#vpai-ai-list label { display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,.08);
+  border-radius: 11px; padding: 10px 11px; font-size: 14.5px; cursor: pointer; }
+#vpai-ai-list input[type="checkbox"] { width: 23px; height: 23px; accent-color: #22c55e; flex: none; }
+#vpai-ai-list .ord { background: #177245; color: #fff; border-radius: 999px; min-width: 28px;
+  text-align: center; padding: 2px 7px; font-weight: 900; }
+#vpai-ai-edit select, #vpai-ai-edit input[type="text"] { width: 100%; padding: 12px; font-size: 15px;
+  border-radius: 11px; border: 0; box-sizing: border-box; }
+#vpai-ai-run { background: #177245 !important; color: #eafff5 !important; }
+#vpai-ai-log { margin: 0; background: rgba(0,0,0,.45); border-radius: 11px; padding: 10px;
+  font: 12.5px/1.6 ui-monospace, monospace; color: #dbeafe; max-height: 130px; overflow-y: auto;
+  white-space: pre-wrap; display: none; }
+.vpai-menubar { overflow-x: auto !important; overflow-y: hidden !important; scrollbar-width: thin; }
+.vpai-menubar > * { flex: none !important; }
+
+/* v1.7.41 lựa chọn AI edit trong OpenReel */
+#vpai-ai-options { display: grid; gap: 10px; }
+#vpai-ai-options h4 { margin: 6px 0 0; font-size: 17px; }
+.vpai-ai-option { border: 2px solid rgba(255,209,102,.45); border-radius: 15px; padding: 13px; display: grid; gap: 7px; background: rgba(255,255,255,.06); }
+.vpai-ai-option.best { border-color: #22c55e; background: rgba(34,197,94,.14); }
+.vpai-ai-option-head { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+.vpai-ai-option-head span { background: #ffd166; color: #111827; border-radius: 999px; padding: 2px 10px; font-weight: 900; }
+.vpai-ai-option h5 { margin: 0; font-size: 18px; }
+.vpai-ai-option p { font-size: 14px; }
+.vpai-ai-option button, #vpai-ai-reanalyze, #vpai-ai-direct { min-height: 50px; font-size: 16px; font-weight: 900; border-radius: 13px; cursor: pointer; }
+.vpai-ai-option button { background: #177245; color: #eafff5; border: 0; }
+
+/* v1.7.44 nút toàn màn hình OpenReel rõ dễ ấn */
+#vpai-fullscreen{position:fixed;right:14px;top:14px;z-index:2147483002;min-height:50px;padding:12px 18px;
+ border:2px solid #fbbf24;border-radius:15px;background:#177245;color:#fff;font-size:16px;font-weight:900;
+ cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.45);white-space:normal;line-height:1.25}
+#vpai-fullscreen:hover{background:#1c8a54}
+
+/* v1.7.45 nút toàn màn hình/Thu nhỏ (Esc) OpenReel: hàng dưới cùng, không chồng menu trên */
+#vpai-corner-btns{position:fixed;right:14px;bottom:14px;z-index:2147483002;display:flex;gap:10px;align-items:center}
+#vpai-corner-btns #vpai-fullscreen,#vpai-corner-btns #vpai-panel-toggle{position:static;right:auto;top:auto;bottom:auto}
+
+/* v1.9.1 quy tắc Huy: không chồng nhau — chừa strip dưới 64px cho hàng nút góc,
+   editor thu ngắn lại thay vì bị nút đè lên timeline/thanh cuộn */
+#root{height:calc(100dvh - 64px) !important}
+#vpai-corner-btns{bottom:8px;right:12px;max-width:calc(100vw - 24px);flex-wrap:wrap;justify-content:flex-end}
+#vpai-openreel-panel{bottom:72px !important}
+@media (max-width:900px){#root{height:calc(100dvh - 112px) !important}}
+
+/* v1.9.1: nút "+" chuyển cảnh + nút trên clip chỉ nhỏ 18-20px ở mép clip,
+   không che thumbnail/tên/waveform (lớp nút to 40px không áp vào timeline clip) */
+button[data-timeline-transition],
+[data-timeline-clip] button{
+  min-width:18px !important;min-height:18px !important;width:18px;height:18px;
+  padding:0 !important;border-radius:4px !important;font-size:11px !important}
+button[data-timeline-transition] svg,[data-timeline-clip] button svg{
+  width:12px !important;height:12px !important}
+
+/* ===== v1.9.3: modal/panel không cắt, không chồng ===== */
+.workspace-ai-connect{
+  width:min(600px,calc(100vw - 24px)) !important;
+  max-width:calc(100vw - 24px) !important;
+  max-height:calc(100dvh - 88px) !important;
+  box-sizing:border-box !important;overflow:hidden !important}
+.workspace-ai-connect *{box-sizing:border-box;min-width:0}
+.workspace-ai-connect-scroll{overflow-y:auto !important;min-height:0}
+.workspace-ai-providers{grid-template-columns:repeat(auto-fit,minmax(150px,1fr)) !important;grid-template-rows:none !important;grid-auto-rows:minmax(52px,auto)}
+.workspace-ai-plans{grid-template-columns:repeat(auto-fit,minmax(180px,1fr)) !important}
+.workspace-ai-model-fields{grid-template-columns:repeat(auto-fit,minmax(160px,1fr)) !important}
+.workspace-ai-credentials input,.workspace-ai-credentials button[role="combobox"]{width:100%;min-width:0}
+.workspace-ai-connect>footer{flex-wrap:wrap}
+.workspace-ai-connect>footer button{white-space:normal}
+[role="dialog"]{max-width:calc(100vw - 24px);max-height:calc(100dvh - 88px)}
+#vpai-openreel-panel{width:min(390px,calc(100vw - 24px)) !important;box-sizing:border-box;
+  max-height:calc(100dvh - 88px) !important;overflow-y:auto}
+#vpai-openreel-panel input,#vpai-openreel-panel select{width:100%;box-sizing:border-box}
+#root{height:calc(100dvh - 64px) !important;overflow:hidden}
+html,body{overflow:hidden}
+@media (max-width:900px){
+  .workspace-ai-connect{width:calc(100vw - 16px) !important;max-width:calc(100vw - 16px) !important}
+  .workspace-ai-connect-content{padding:0 14px !important}
+  .workspace-ai-connect-heading{padding:16px 52px 12px 14px !important}
+}
+
+/* v1.9.3: thanh menu trên gọn lại, nút Xuất không bị cắt ở 1366px */
+button.vpai-menu-btn{min-height:36px !important;padding:6px 8px !important;font-size:13.5px !important}
+.vpai-menubar{overflow:visible !important;flex-wrap:wrap}
+
+/* v1.9.3: inspector ô số luôn thấy giá trị, tab không cắt */
+input[type="number"]{background:#1f2937 !important;color:#f9fafb !important;
+  border:1px solid #4b5563 !important;border-radius:8px;min-width:52px;text-align:right}
+input[type="number"]::placeholder{color:#9ca3af}
+[role="tablist"]{flex-wrap:wrap !important;max-width:100%}
+[role="tab"]{padding:8px 10px !important;min-height:38px !important;white-space:nowrap}
+
+/* v1.9.3: rail công cụ có nhãn dưới icon, dễ đọc như bố cục Huy gửi */
+.workspace-rail-button{flex-direction:column !important;gap:2px !important;
+  width:68px !important;height:auto !important;min-height:52px !important;padding:6px 2px !important}
+.workspace-rail-button::after{content:attr(aria-label);font-size:10px;line-height:1.15;
+  text-align:center;white-space:normal;word-break:break-word}
+.workspace-rail{width:76px}
+
+/* v1.9.3: cửa sổ hẹp 900px không bị workspace min-width 1024 cắt preview */
+.editor-shell:not(.editor-compact) .editor-workspace{min-width:0 !important}
+
+/* ===== v1.9.4: không thanh nào bị che/cắt (Huy: nút Render, thanh dưới,
+   hàng Sequence 1) — nguyên nhân: lớp nút-to 40px + vpai-menubar flex-wrap
+   áp nhầm vào rail/timeline/preview làm nội dung tràn sang panel bên cạnh
+   và bị panel đè. Nay mọi thanh tự xuống hàng trong chính cột của nó. */
+.workspace-rail{width:76px !important;flex:none}
+.workspace-rail-scroll{flex-direction:column !important;flex-wrap:nowrap !important;
+  overflow-y:auto !important;overflow-x:hidden !important;align-items:center !important}
+.workspace-topbar{height:auto !important;min-height:44px;flex-wrap:wrap !important;
+  row-gap:4px;padding-top:4px;padding-bottom:4px}
+.workspace-actions{flex-wrap:wrap !important;row-gap:4px}
+.workspace-topbar button{min-height:34px !important}
+.workspace-sequence-tabs{height:auto !important;min-height:34px;align-items:center;
+  overflow-x:auto;overflow-y:hidden}
+.workspace-sequence-tabs [role="tab"]{min-height:30px !important;padding:4px 8px !important;
+  font-size:12.5px !important;align-self:center}
+.workspace-timeline-toolbar{height:auto !important;min-height:42px;flex-wrap:wrap !important;
+  overflow:visible !important;row-gap:4px;padding-top:4px;padding-bottom:4px;align-content:center}
+.workspace-timeline-toolbar>*{flex:none}
+.workspace-timeline-toolbar button{min-height:34px !important}
+.workspace-timeline-toolbar .workspace-timeline-summary{margin-left:auto}
+.workspace-timeline-toolbar .workspace-timeline-zoom{flex:0 1 120px;min-width:64px}
+[data-testid="render-cache-controls"]{flex:none;position:relative;z-index:2}
+.workspace-preview-controls{height:auto !important}
+.workspace-preview-controls [data-preview-transport]{height:auto !important;min-height:48px;
+  flex-wrap:wrap !important;row-gap:2px;padding-top:4px;padding-bottom:4px}
+.workspace-preview-controls button{min-height:32px !important}
+.workspace-panel-tabs{flex-wrap:wrap !important;height:auto !important}
+.workspace-panel-tabs [role="tab"],[role="tablist"] [role="tab"]{min-height:34px !important;padding:6px 10px !important}
+#vpai-corner-btns{bottom:8px;z-index:2147483002}
+#vpai-corner-btns button{min-height:44px}
+#root{height:calc(100dvh - 60px) !important}
+@media (max-width:900px){#root{height:calc(100dvh - 108px) !important}
+  .workspace-timeline-toolbar button{min-height:32px !important}}
+/* v1.9.4b: cot preview khong day thanh dieu khien xuong duoi man hinh */
+.editor-stage{display:flex !important;flex-direction:column;min-height:0}
+.editor-stage>*{min-height:0;min-width:0}
+.workspace-preview-area{padding:12px !important;overflow:auto !important}
+.workspace-project-card{max-height:100%;overflow-y:auto}
+.workspace-preview-controls{flex:none}
+.workspace-preview-controls [data-preview-playback]{flex-wrap:wrap}
+.workspace-preview-controls [data-preview-tools]{flex-wrap:wrap}
+/* v1.9.4c: hang timeline du cao, cot preview vua khung, meters khong de nut */
+.editor-workspace{grid-template-rows:minmax(0,1fr) 6px minmax(190px,36%) !important}
+.editor-stage{height:100%;max-height:100%}
+[data-tour="preview"]{height:100% !important;max-height:100%}
+.workspace-preview-controls{margin-top:auto}
+.workspace-timeline-toolbar{padding-right:54px}
+@media (max-width:1100px){
+ .editor-workspace{grid-template-columns:76px minmax(130px,22vw) 6px minmax(150px,24vw) 6px minmax(0,1fr) !important}
+}
+/* v1.9.4d: shell editor vua vung tren dai nut goc, thanh duoi khong bi cat */
+.editor-shell{height:calc(100dvh - 60px) !important;max-height:calc(100dvh - 60px) !important}
+@media (max-width:900px){.editor-shell{height:calc(100dvh - 108px) !important;max-height:calc(100dvh - 108px) !important}}

@@ -1,0 +1,12 @@
+{
+  "description": "Văn Phòng AI 3D — app local portable của Huy (Phase 7, tu phoi hop/lich/doanh thu/de xuat/giong noi/dong bo, Muse tu duyet Bang viec, han muc tu dung 0,02B/ngay, Gemini / Muse AccGiaRe / Nov AI motion-2.6/3.0 + Muse Video 2.0 + giong ElevenLabs) + Tao video ban hang Nov AI 13 model + app Nov AI 74 cong cu + Klinkai xem truoc anh/video/link TikTok",
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "van-phong-ai-3d",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "2.0.38"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "openreel",
+  "name": "Chỉnh sửa video (OpenReel)",
+  "version": "1.8.1",
+  "source": "https://github.com/Augani/openreel-video",
+  "commit": "d2b96d6e331c154eb86ddc9bb6a5527d6205874c",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2024-2026 Augustus Otu and Contributors",
+  "entry": "index.html?vpai=1"
+}

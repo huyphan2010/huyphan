@@ -1,0 +1,299 @@
+/* v2.0.31 App Nov AI trong May tinh Giam doc — nen den/xam rat toi cham
+   luoi mo, chu trang/xam, xanh la nut Tao/Credit, tim Grok vo han/HOT,
+   vang Credit, do bao tri (kiem ke nov.ai.vn 24/12/2026).
+   Khong chong/trung/cat: moi khoi min-width:0, flex-wrap, container
+   query <=900px sidebar thanh hang ngang + form 1 cot. */
+.dbody-nov{padding:0!important;overflow:hidden;position:relative;height:100%;container-type:inline-size}
+.nv-app{display:flex;height:100%;min-height:560px;color:#f3f4f6;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+  background-color:#07080a;background-image:radial-gradient(rgba(255,255,255,.055) 1px,transparent 1.4px);
+  background-size:22px 22px;line-height:1.45}
+.nv-app *{box-sizing:border-box}
+.nv-app button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.nv-app a{color:inherit}
+.nv-muted{color:#9ca3af}
+.nv-muted.small,.nv-small{font-size:12.5px}
+.nv-warn{color:#fca5a5;font-weight:700}
+.nv-warn.small{font-size:12.5px}
+.nv-row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.nv-row.tight{margin:8px 0 0}
+.nv-row.between{justify-content:space-between;align-items:flex-start}
+.nv-btn{display:inline-flex;align-items:center;gap:6px;background:#171b24;color:#e5e7eb;
+  border:1.5px solid #2b3242;border-radius:999px;padding:8px 16px;font-weight:800;text-decoration:none;white-space:nowrap}
+.nv-btn:hover{border-color:#22c55e}
+.nv-btn.primary{background:linear-gradient(180deg,#22c55e,#16a34a);border-color:#22c55e;color:#04150a}
+.nv-btn.create{background:linear-gradient(180deg,#4ade80,#16a34a);border-color:#4ade80;color:#04150a;
+  font-size:16.5px;padding:13px 34px;box-shadow:0 6px 22px rgba(34,197,94,.35)}
+.nv-btn.create:hover:not(:disabled){filter:brightness(1.08)}
+.nv-btn.gold{background:linear-gradient(180deg,#fbbf24,#f59e0b);border-color:#fbbf24;color:#231300}
+.nv-btn.purple{background:linear-gradient(180deg,#a855f7,#7c3aed);border-color:#a855f7;color:#fff}
+.nv-btn.small{padding:5px 12px;font-size:13px}
+.nv-btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.nv-badge{display:inline-flex;align-items:center;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:900;letter-spacing:.02em;white-space:nowrap}
+.nv-badge.hot{background:linear-gradient(90deg,#a855f7,#ec4899);color:#fff}
+.nv-badge.new{background:#14532d;color:#4ade80;border:1px solid #22c55e}
+.nv-badge.maint{background:#7f1d1d;color:#fecaca;border:1px solid #ef4444}
+.nv-badge.web{background:#312e81;color:#c7d2fe;border:1px solid #6366f1}
+.nv-badge.run{background:#14532d;color:#4ade80}
+.nv-badge.st-processing,.nv-badge.st-running,.nv-badge.st-queued,.nv-badge.st-submitting,.nv-badge.st-pending{background:#1e3a5f;color:#93c5fd}
+.nv-badge.st-succeeded,.nv-badge.st-done,.nv-badge.st-completed,.nv-badge.st-success{background:#14532d;color:#4ade80}
+.nv-badge.st-failed,.nv-badge.st-error{background:#7f1d1d;color:#fecaca}
+.nv-badge.st-cancelled,.nv-badge.st-canceled{background:#374151;color:#d1d5db}
+.nv-server{background:#111827;color:#4ade80;border:1px solid #22c55e;border-radius:999px;
+  padding:2px 9px;font-weight:900;font-size:11.5px;text-transform:uppercase;white-space:nowrap}
+.nv-price{color:#fbbf24;font-weight:900;white-space:nowrap}
+.nv-price .vnd-note{color:#d6b25e}
+.nv-maint-text{color:#f87171;font-weight:900}
+
+/* ---------- sidebar ---------- */
+.nv-side{flex:0 0 240px;width:240px;min-width:0;display:flex;flex-direction:column;gap:12px;
+  padding:16px 14px;overflow-y:auto;overflow-x:hidden;background:rgba(10,12,16,.92);
+  border-right:1px solid #1f2430}
+.nv-logo{display:flex;align-items:center;gap:9px;font-size:23px;font-weight:900;letter-spacing:.01em}
+.nv-logo svg{width:44px;height:28px;flex:0 0 auto}
+.nv-logo b{background:linear-gradient(90deg,#38bdf8,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nv-search{width:100%;box-sizing:border-box;padding:10px 13px;border-radius:12px;border:1.5px solid #2b3242;
+  background:#10141c;color:#f3f4f6;font:inherit;font-weight:600;outline:none}
+.nv-search:focus{border-color:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.22)}
+.nv-search::placeholder{color:#6b7280}
+.nv-nav,.nv-groups{display:flex;flex-direction:column;gap:4px}
+.nv-nav-item,.nv-group-item{display:flex;align-items:center;gap:8px;width:100%;text-align:left;
+  padding:9px 12px;border-radius:11px;font-weight:800;color:#d1d5db;min-width:0}
+.nv-nav-item:hover,.nv-group-item:hover{background:#151a24}
+.nv-nav-item.active,.nv-group-item.active{background:linear-gradient(90deg,rgba(34,197,94,.22),rgba(56,189,248,.14));color:#fff}
+.nv-nav-item.grok.active{background:linear-gradient(90deg,rgba(168,85,247,.35),rgba(236,72,153,.2))}
+.nv-group-item span{flex:1;min-width:0;overflow-wrap:anywhere}
+.nv-group-item small{background:#1f2430;color:#9ca3af;border-radius:999px;padding:1px 8px;font-weight:800}
+.nv-side-label{font-size:11.5px;font-weight:900;letter-spacing:.14em;color:#6b7280;margin-top:4px}
+.nv-balance-card{margin-top:auto;background:linear-gradient(160deg,#171208,#10141c);border:1.5px solid #92600a;
+  border-radius:16px;padding:13px;min-width:0}
+.nv-balance-label{font-size:12px;font-weight:900;letter-spacing:.08em;color:#d6b25e;text-transform:uppercase}
+.nv-balance-num{font-size:19px;font-weight:900;color:#fbbf24;overflow-wrap:anywhere}
+.nv-side-foot{font-size:11.5px;color:#6b7280}
+
+/* ---------- main / thanh tren ---------- */
+.nv-main{flex:1;min-width:0;overflow-y:auto;overflow-x:hidden;padding:14px 22px 34px;overflow-anchor:none}
+.nv-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.nv-top-search{flex:1 1 280px;min-width:0;display:flex;align-items:center;gap:8px;
+  background:#10141c;border:1.5px solid #2b3242;border-radius:999px;padding:0 16px;color:#9ca3af}
+.nv-top-search:focus-within{border-color:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.22)}
+.nv-top-search input{flex:1;min-width:0;background:none;border:0;outline:none;color:#f3f4f6;
+  font:inherit;font-weight:600;padding:11px 0}
+.nv-top-search input::placeholder{color:#6b7280}
+.nv-credit-chip{background:#171208;border:1.5px solid #92600a;color:#fbbf24;border-radius:999px;
+  padding:9px 16px;font-weight:900;white-space:nowrap}
+.nv-title{margin:2px 0 4px;font-size:27px;font-weight:900;overflow-wrap:anywhere}
+.nv-sub{margin:0 0 14px;max-width:900px}
+.nv-alert{background:rgba(146,64,14,.22);border:1.5px solid #f59e0b;color:#fde68a;
+  border-radius:14px;padding:12px 15px;margin:0 0 14px;font-weight:600}
+.nv-alert.web{background:rgba(76,29,149,.28);border-color:#a855f7;color:#e9d5ff}
+.nv-empty{background:#0e1118;border:1.5px dashed #2b3242;border-radius:16px;padding:26px;
+  text-align:center;color:#9ca3af;font-weight:700;margin:12px 0}
+.nv-card{background:rgba(14,17,24,.94);border:1px solid #232a38;border-radius:18px;
+  padding:16px;margin:0 0 16px;min-width:0}
+.nv-card h2{margin:0 0 10px;font-size:18px}
+.nv-sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:18px 0 10px}
+.nv-sec-head h2{margin:0;font-size:19px}
+.nv-card .nv-sec-head{margin-top:0}
+.nv-grok-banner{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 16px;
+  background:linear-gradient(100deg,rgba(124,58,237,.4),rgba(236,72,153,.22) 60%,rgba(14,17,24,.9));
+  border:1.5px solid #a855f7;border-radius:18px;padding:15px 18px;min-width:0}
+.nv-grok-banner>div:first-child{flex:1 1 260px;min-width:0}
+.nv-grok-banner.big{padding:22px}
+.nv-grok-price{font-size:21px;font-weight:900;color:#e9d5ff;white-space:nowrap}
+
+/* ---------- luoi cong cu ---------- */
+.nv-tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:12px}
+.nv-tool-card{display:flex;flex-direction:column;gap:7px;text-align:left;min-width:0;
+  background:rgba(14,17,24,.94);border:1.5px solid #232a38;border-radius:16px;padding:14px}
+.nv-tool-card:hover{border-color:#22c55e;box-shadow:0 8px 24px rgba(34,197,94,.16)}
+.nv-tool-top{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.nv-tool-no{color:#6b7280;font-weight:900;font-size:12px;margin-right:auto}
+.nv-tool-name{font-weight:900;font-size:16px;overflow-wrap:anywhere}
+.nv-tool-desc{color:#9ca3af;font-size:13px;flex:1;overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nv-tool-meta{display:flex;gap:7px;align-items:center;min-width:0}
+.nv-tool-model{color:#d1d5db;font-size:13px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nv-tool-foot{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.nv-home-jobs{margin-top:20px}
+
+/* ---------- form cong cu ---------- */
+.nv-breadcrumb{display:flex;gap:7px;flex-wrap:wrap;align-items:center;color:#9ca3af;font-weight:700;margin-bottom:6px}
+.nv-breadcrumb button{color:#9ca3af;font-weight:800;padding:2px 0}
+.nv-breadcrumb button:hover{color:#4ade80}
+.nv-breadcrumb span{color:#f3f4f6;overflow-wrap:anywhere}
+.nv-chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.nv-chip{background:#10141c;border:1.5px solid #2b3242;border-radius:999px;padding:5px 13px;font-weight:800;font-size:13.5px}
+.nv-chip.price{color:#fbbf24;border-color:#92600a;background:#171208}
+.nv-chip.btn:hover{border-color:#22c55e}
+.nv-form-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);gap:16px;align-items:start}
+.nv-model-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:#0b2e1a;
+  border:1.5px solid #166534;border-radius:14px;padding:12px 14px;margin-bottom:14px;min-width:0}
+.nv-model-info{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.nv-model-info b{overflow-wrap:anywhere}
+.nv-fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.nv-field{display:flex;flex-direction:column;gap:6px;min-width:0;font-weight:700;font-size:13.5px;position:relative}
+.nv-field.wide{grid-column:1/-1}
+.nv-field-label{color:#e5e7eb}
+.nv-field input[type=text],.nv-field input[type=number],.nv-field textarea,.nv-field select{
+  width:100%;box-sizing:border-box;padding:11px 13px;border:1.5px solid #2b3242;border-radius:12px;
+  background:#0b0f16;color:#f3f4f6;font:inherit;font-weight:600;outline:none}
+.nv-field textarea{resize:vertical;min-height:52px}
+.nv-field input:focus,.nv-field textarea:focus,.nv-field select:focus{
+  border-color:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.22)}
+.nv-field select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:36px;
+  background-color:#0d1f16;
+  background-image:linear-gradient(45deg,transparent 50%,#4ade80 50%),
+    linear-gradient(135deg,#4ade80 50%,transparent 50%),
+    linear-gradient(180deg,#123524,#0d1f16);
+  background-position:calc(100% - 19px) 55%,calc(100% - 13px) 55%,0 0;
+  background-size:6px 6px,6px 6px,100% 100%;background-repeat:no-repeat}
+.nv-field select:focus{border-color:#a855f7;box-shadow:0 0 0 3px rgba(168,85,247,.28)}
+.nv-field select option{background:#10141c;color:#f3f4f6}
+.nv-hint{font-weight:500;color:#9ca3af;font-size:12.5px}
+.nv-charcount{align-self:flex-end;color:#6b7280;font-size:12px;font-weight:700}
+.nv-toggle{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;
+  background:#10141c;border:1.5px solid #2b3242;border-radius:999px;padding:6px 14px 6px 6px;font-weight:800}
+.nv-toggle i{width:38px;height:21px;border-radius:999px;background:#374151;position:relative;flex:0 0 auto;transition:background .15s}
+.nv-toggle i::after{content:"";position:absolute;top:2.5px;left:3px;width:16px;height:16px;
+  border-radius:50%;background:#e5e7eb;transition:left .15s}
+.nv-toggle.on{border-color:#22c55e;color:#4ade80}
+.nv-toggle.on i{background:#16a34a}
+.nv-toggle.on i::after{left:19px}
+.nv-linkbox{background:linear-gradient(180deg,rgba(146,96,10,.2),rgba(14,17,24,.6));
+  border:1.5px solid #92600a;border-radius:14px;padding:12px 14px;margin-bottom:2px}
+.nv-linkrow{display:flex;gap:9px;flex-wrap:wrap;align-items:stretch}
+.nv-linkrow input{flex:1 1 240px;min-width:0}
+.nv-linkstatus{font-weight:700;font-size:13.5px;overflow-wrap:anywhere}
+.nv-file-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.nv-file-item{background:#0b0f16;border:1.5px solid #2b3242;border-radius:14px;padding:8px;
+  display:flex;flex-direction:column;gap:6px;min-width:0}
+.nv-file-item img,.nv-file-item video{width:100%;max-height:190px;object-fit:contain;
+  border-radius:9px;background:#000;display:block}
+.nv-file-item audio{width:100%}
+.nv-file-name{font-size:12px;color:#9ca3af;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nv-file-del{align-self:flex-start;background:#2a1215;border:1px solid #7f1d1d;color:#fca5a5;
+  border-radius:999px;padding:3px 11px;font-weight:800;font-size:12.5px}
+.nv-file-del:hover{border-color:#ef4444}
+.nv-file-add{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  min-height:118px;border:2px dashed #2f6b45;border-radius:14px;background:rgba(20,83,45,.14);
+  cursor:pointer;text-align:center;padding:12px;min-width:0}
+.nv-file-add:hover,.nv-file-add.over{border-color:#22c55e;background:rgba(34,197,94,.16)}
+.nv-file-add small{color:#9ca3af}
+.nv-file-plus{font-size:26px;color:#4ade80;font-weight:900;line-height:1}
+.nv-file-full{grid-column:1/-1;color:#9ca3af;font-weight:700;font-size:13px}
+.nv-estimate{background:#171208;border:1.5px solid #92600a;border-radius:14px;
+  padding:12px 15px;font-weight:700;margin-top:14px;overflow-wrap:anywhere}
+.nv-result-empty{text-align:center;padding:34px 14px;color:#d1d5db}
+.nv-result-art{font-size:52px;line-height:1;margin-bottom:12px;
+  background:linear-gradient(90deg,#22c55e,#38bdf8,#a855f7);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.nv-perks{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.nv-perks span{background:#10141c;border:1px solid #2b3242;color:#9ca3af;
+  border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:800}
+
+/* ---------- job / lich su ---------- */
+.nv-pills{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.nv-pill{background:#10141c;border:1.5px solid #2b3242;color:#d1d5db;border-radius:999px;
+  padding:7px 16px;font-weight:800}
+.nv-pill.active{background:linear-gradient(90deg,rgba(34,197,94,.3),rgba(56,189,248,.2));
+  border-color:#22c55e;color:#fff}
+.nv-job{background:rgba(14,17,24,.94);border:1px solid #232a38;border-radius:15px;
+  padding:13px 15px;margin:0 0 11px;min-width:0}
+.nv-result .nv-job{background:#0b0f16}
+.nv-job-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap;min-width:0}
+.nv-job-head b{overflow-wrap:anywhere}
+.nv-bar{height:10px;background:#1f2430;border-radius:999px;overflow:hidden;margin:10px 0 6px}
+.nv-bar>i{display:block;height:100%;border-radius:999px;transition:width .5s;
+  background:linear-gradient(90deg,#22c55e,#38bdf8,#a855f7)}
+.nv-job-media{margin-top:10px}
+.nv-job-media img,.nv-job-media video{width:100%;max-height:420px;object-fit:contain;
+  border-radius:12px;background:#000;display:block}
+.nv-job-media audio{width:100%}
+
+/* ---------- hop xac nhan / chon model / toast ---------- */
+#nv-confirm,#nv-model-dialog{position:fixed;inset:0;z-index:10002;background:rgba(2,4,8,.72);
+  display:none;align-items:center;justify-content:center;padding:18px}
+#nv-confirm.open,#nv-model-dialog.open{display:flex}
+.nv-confirm-box,.nv-dialog-box{background:#0e1118;color:#f3f4f6;border:1.5px solid #2b3242;
+  border-radius:18px;padding:22px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.6);
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+.nv-confirm-box{max-width:480px}
+.nv-dialog-box{max-width:680px;max-height:88vh;overflow-y:auto}
+.nv-confirm-box h3,.nv-dialog-box h3{margin:0 0 8px;font-size:19px}
+.nv-confirm-box .nv-muted,.nv-dialog-box .nv-muted{color:#9ca3af}
+.nv-confirm-box .nv-row,.nv-dialog-box .nv-row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:14px 0 0}
+.nv-confirm-box .nv-row.between,.nv-dialog-box .nv-row.between{justify-content:space-between;align-items:flex-start;margin-top:0}
+.nv-confirm-box .nv-btn,.nv-dialog-box .nv-btn{display:inline-flex;align-items:center;gap:6px;background:#171b24;
+  color:#e5e7eb;border:1.5px solid #2b3242;border-radius:999px;padding:8px 16px;font-weight:800;
+  cursor:pointer;font:inherit;text-decoration:none}
+.nv-confirm-box .nv-btn.primary{background:linear-gradient(180deg,#22c55e,#16a34a);border-color:#22c55e;color:#04150a}
+.nv-dialog-box .nv-btn.purple{background:linear-gradient(180deg,#a855f7,#7c3aed);border-color:#a855f7;color:#fff}
+.nv-dialog-box .nv-btn.small{padding:5px 12px;font-size:13px}
+.nv-model-list{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.nv-model-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;width:100%;text-align:left;
+  background:#10141c;border:1.5px solid #2b3242;border-radius:14px;padding:11px 14px;
+  color:#f3f4f6;cursor:pointer;font:inherit;min-width:0}
+.nv-model-row:hover{border-color:#22c55e}
+.nv-model-row.active{border-color:#22c55e;background:rgba(34,197,94,.13)}
+.nv-model-row.maint{opacity:.72}
+.nv-model-row.maint:hover{border-color:#ef4444}
+.nv-model-row-main{flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:1px}
+.nv-model-row-main b{overflow-wrap:anywhere}
+.nv-model-row-main small{color:#9ca3af}
+.nv-tick{color:#4ade80;font-weight:900;font-size:17px}
+#nv-toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(16px);
+  z-index:10003;max-width:min(640px,92vw);background:#052e16;color:#dcfce7;
+  border:1.5px solid #22c55e;border-radius:14px;padding:12px 18px;font-weight:800;
+  font-family:system-ui,sans-serif;box-shadow:0 16px 44px rgba(0,0,0,.55);
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;overflow-wrap:anywhere}
+#nv-toast.open{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- cua so hep <=900px: sidebar hang ngang, form 1 cot ---------- */
+@container (max-width:900px){
+  .nv-app{flex-direction:column;min-height:0}
+  .nv-side{flex:0 0 auto;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;
+    overflow:visible;border-right:0;border-bottom:1px solid #1f2430;padding:12px 14px;gap:9px}
+  .nv-logo{font-size:19px}
+  .nv-logo svg{width:36px;height:23px}
+  .nv-side .nv-search{flex:1 1 180px;width:auto}
+  .nv-nav{flex-direction:row;flex-wrap:wrap}
+  .nv-side-label{display:none}
+  .nv-groups{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:2px}
+  .nv-group-item{width:auto;white-space:nowrap}
+  .nv-balance-card{margin:0;flex:1 1 240px}
+  .nv-side-foot{display:none}
+  .nv-main{padding:12px 14px 28px}
+  .nv-form-grid{grid-template-columns:minmax(0,1fr)}
+  .nv-fields{grid-template-columns:minmax(0,1fr)}
+  .nv-tool-grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+  .nv-title{font-size:23px}
+}
+@container (max-width:560px){
+  .nv-tool-grid{grid-template-columns:minmax(0,1fr)}
+  .nv-file-grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
+  .nv-btn.create{width:100%;justify-content:center}
+  .nv-top .nv-btn.gold{flex:1;justify-content:center}
+}
+@media (max-width:900px){
+  .nv-confirm-box,.nv-dialog-box{padding:17px}
+}
+
+/* v2.0.31 chong CSS toan cuc .dwin-body (nen trang) de len app Nov den */
+.dbody-nov section,.dbody-nov fieldset{background:rgba(14,17,24,.94);border:1px solid #232a38;
+  box-shadow:none;color:#f3f4f6}
+.dbody-nov .nv-group-sec{background:transparent;border:0;padding:0;margin:0}
+.dbody-nov button.nv-tool-card{background:rgba(14,17,24,.94);border:1.5px solid #232a38;color:#f3f4f6}
+.dbody-nov button.nv-tool-card:hover{border-color:#22c55e}
+.dbody-nov .nv-search,.dbody-nov .nv-field input[type=text],.dbody-nov .nv-field input[type=number],
+.dbody-nov .nv-field textarea{background:#10141c!important;color:#f3f4f6!important;border-color:#2b3242}
+.dbody-nov select{background-image:linear-gradient(135deg,#052e16,#14532d)!important;
+  border-color:#22c55e!important;color:#dcfce7!important}
+.dbody-nov select option{background:#0e1118;color:#f3f4f6}
+.dbody-nov .nv-group-item span{overflow-wrap:normal}
+@container (max-width:900px){
+  .nv-groups{flex:1 1 100%}
+  .nv-group-item{flex:0 0 auto}
+  .nv-group-item span{white-space:nowrap}
+}
+
+.dbody-nov .nv-nav-item,.dbody-nov .nv-group-item{padding:7px 12px}

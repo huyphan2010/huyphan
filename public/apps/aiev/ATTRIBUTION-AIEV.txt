@@ -1,0 +1,6 @@
+AIEV — AI Edit Video by noti.vn
+Source: https://github.com/notivn/AIEV
+Commit checked latest: e40fe034837de71a8d638ab34c71527a4b40cca8 (main, 2026-10-09)
+License: MIT (see LICENSE-AIEV-MIT.txt)
+Adapted for Van Phong AI 3D: director Muse (AccGiaRe) replaces Claude; local ffmpeg rendering; SFX synthesized locally (repo SFX library not redistributed).
+Font: Be Vietnam Pro (SIL OFL, see fonts/OFL-BeVietnamPro.txt)

@@ -1,0 +1,42 @@
+/* v2.0.5 Phòng trao đổi 2 Muse — nút trong topbar, panel không chồng phần tử */
+#tm-launch{background:#7c2d12 !important;color:#fff !important;border:2px solid #f2c14e !important;border-radius:999px;padding:8px 13px;font-weight:800;cursor:pointer;white-space:nowrap}
+#tm-panel{position:fixed;inset:3vh 3vw;z-index:9998;background:#fffdf6;color:#17302e;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.45);display:none;flex-direction:column;overflow:hidden;font-family:system-ui,sans-serif}
+#tm-panel.open{display:flex}
+#tm-head{display:flex;align-items:center;gap:12px;padding:14px 18px;background:#123c3a;color:#fff;flex-wrap:wrap}
+#tm-head h2{margin:0;font-size:20px;flex:1;min-width:220px}
+#tm-body{overflow:auto;padding:16px 18px;line-height:1.45}
+.tm-grid{display:grid;grid-template-columns:minmax(300px,400px) minmax(0,1fr);gap:16px;align-items:start}
+.tm-card{border:1px solid #e2d5ae;border-radius:14px;padding:14px;margin:0 0 14px;background:#fff;min-width:0}
+.tm-card h3{margin:0 0 10px}
+.tm-muted{color:#5c6b68;font-size:13px}
+.tm-form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tm-field{display:flex;flex-direction:column;gap:5px;min-width:0;font-size:13px;font-weight:700}
+.tm-field.wide{grid-column:1/-1}
+.tm-field input,.tm-field select,.tm-field textarea,.tm-select{width:100%;box-sizing:border-box;padding:10px 12px;border:1.5px solid #cbb26a;border-radius:12px;background:linear-gradient(180deg,#fff,#fff8e6);color:#17302e;font:inherit;font-weight:600;outline:none}
+.tm-field select,.tm-select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#7c2d12 50%),linear-gradient(135deg,#7c2d12 50%,transparent 50%),linear-gradient(180deg,#fff,#fff8e6);background-position:calc(100% - 18px) 55%,calc(100% - 12px) 55%,0 0;background-size:6px 6px,6px 6px,100% 100%;background-repeat:no-repeat;padding-right:34px;cursor:pointer}
+.tm-field input:focus,.tm-field select:focus,.tm-field textarea:focus,.tm-select:focus{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.18)}
+.tm-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.tm-btn{background:#fff;border:1px solid #cbb26a;border-radius:999px;padding:8px 13px;cursor:pointer;font-weight:700;color:#17302e}
+.tm-btn.primary{background:#0f766e;color:#fff;border-color:#0f766e}
+.tm-btn.warn{background:#7c2d12;color:#fff;border-color:#7c2d12}
+.tm-btn:disabled{opacity:.55;cursor:wait}
+.tm-queue{display:flex;flex-direction:column;gap:10px}
+.tm-item{border:1.5px solid #e2d5ae;border-radius:14px;padding:12px;background:#fff;cursor:pointer;min-width:0}
+.tm-item.on{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.14)}
+.tm-item-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tm-code{font-weight:900;letter-spacing:.02em}
+.tm-badge{border-radius:999px;padding:3px 9px;font-size:12px;font-weight:800;background:#f3ead2}
+.tm-badge.waiting{background:#fef3c7}.tm-badge.searching{background:#dbeafe}
+.tm-badge.returned{background:#dcfce7}.tm-badge.received{background:#0f766e;color:#fff}
+.tm-badge.error{background:#fee2e2}.tm-badge.telegram{background:#e0f2fe}
+.tm-products{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
+.tm-product{border:1px solid #eee3c2;border-radius:12px;padding:9px;min-width:0;background:#fffdf6}
+.tm-product img{width:100%;height:150px;object-fit:cover;border-radius:9px;display:block;background:#f3ead2}
+.tm-product a{color:#0f766e;font-weight:700;overflow-wrap:anywhere}
+.tm-pick{display:flex;gap:9px;align-items:flex-start;border:1px solid #eee3c2;border-radius:11px;padding:8px;margin:7px 0;background:#fff}
+.tm-pick img{width:54px;height:54px;object-fit:cover;border-radius:8px;flex:none;background:#f3ead2}
+.tm-pick span{min-width:0;overflow-wrap:anywhere}
+#tm-toast{position:sticky;bottom:0;background:#123c3a;color:#fff;border-radius:12px;padding:11px 14px;margin-top:12px;display:none}
+@media (max-width:900px){#tm-panel{inset:1.5vh 2vw}.tm-grid{grid-template-columns:minmax(0,1fr)}.tm-form{grid-template-columns:minmax(0,1fr)}#tm-head h2{font-size:17px}}
+
+.tm-template{background:#fffdf4;border:1px solid #e7d9ae;border-radius:12px;padding:12px;white-space:pre-wrap;word-break:break-word;font:13px/1.55 ui-monospace,Consolas,monospace;margin:10px 0}

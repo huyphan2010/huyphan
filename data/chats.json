@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "chats": {
+    "gemini": [],
+    "muse": [
+      {
+        "role": "user",
+        "content": "🎬 Tạo video: tạo cho tôi 1 video con mèo",
+        "at": 1797745212384,
+        "mediaId": null,
+        "mediaTaskId": "viec-1797745212381-5yb468",
+        "images": []
+      },
+      {
+        "role": "assistant",
+        "content": "🎬 Đang tạo video cho sếp… Xong mình giao cho Tiếp nhận video và gửi bản xem ngay tại đây.",
+        "at": 1797745212384,
+        "mediaId": null,
+        "mediaTaskId": "viec-1797745212381-5yb468",
+        "images": []
+      },
+      {
+        "role": "assistant",
+        "content": "🎬 Video xong rồi sếp! Đã giao cho Tiếp nhận video, lưu ở ket-qua/2026-12-20/Video-tao-cho-toi-1-video-con-meo-mxvf4cud.mp4.",
+        "at": 1797745276181,
+        "mediaId": "media-1797745276176-e7n2rt",
+        "mediaTaskId": "viec-1797745212381-5yb468",
+        "images": []
+      },
+      {
+        "role": "user",
+        "content": "🎬 Tạo video: tạo 1 video con chó",
+        "at": 1798018888701,
+        "mediaId": null,
+        "mediaTaskId": "viec-1798018888694-nqxiwu",
+        "images": []
+      },
+      {
+        "role": "assistant",
+        "content": "🎬 Đang tạo video cho sếp… Xong mình giao cho Tiếp nhận video và gửi bản xem ngay tại đây.",
+        "at": 1798018888701,
+        "mediaId": null,
+        "mediaTaskId": "viec-1798018888694-nqxiwu",
+        "images": []
+      },
+      {
+        "role": "assistant",
+        "content": "⚠️ Tạo video lỗi: Mọi key AccGiaRe đang tạm nghỉ do lỗi/giới hạn tần suất. Chờ một lúc hoặc thêm key khác trong ⚙️ Cài đặt AI. App đã chờ và tự thử lại 2 lượt gửi; máy chủ AccGiaRe vẫn lỗi 5xx. Theo docs AccGiaRe lượt lỗi upstream được hoàn 100%, bấm “Thử lại đoạn lỗi” tạo lượt mới an toàn, không trừ trùng lượt lỗi.",
+        "at": 1798018946757,
+        "mediaId": null,
+        "mediaTaskId": "viec-1798018888694-nqxiwu"
+      }
+    ]
+  }
+}

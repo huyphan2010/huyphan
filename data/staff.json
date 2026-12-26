@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "staff": [
+    {
+      "id": "quan-ly",
+      "name": "Minh Anh",
+      "emoji": "🧭",
+      "shirt": 15691663,
+      "hair": 3878184,
+      "female": false,
+      "zone": "dieu-hanh",
+      "slotId": "ban-1",
+      "desc": "Nhận việc chung, chia cho đúng nhân viên, theo dõi tiến độ và báo cáo lại cho Huy.",
+      "role": "Quản lý"
+    },
+    {
+      "id": "san-pham-win",
+      "name": "Khánh Linh",
+      "emoji": "🛍️",
+      "shirt": 16038210,
+      "hair": 2960691,
+      "female": false,
+      "zone": "san-pham-win",
+      "slotId": "ban-2",
+      "desc": "Tìm sản phẩm thời trang nữ TikTok Shop bán tốt, gửi danh sách kèm ảnh thật và file JSON lúc 18h.",
+      "role": "Sản phẩm win"
+    },
+    {
+      "id": "hai-anh",
+      "name": "Thu Hằng",
+      "emoji": "🎬",
+      "shirt": 8154073,
+      "hair": 2038295,
+      "female": true,
+      "zone": "video",
+      "slotId": "ban-3",
+      "desc": "Tạo video Hải Anh nhảy theo video mẫu, giữ chuẩn khuôn mặt, trang phục, background và nhạc gốc.",
+      "role": "Video Hải Anh"
+    },
+    {
+      "id": "ha-vii",
+      "name": "Ngọc Mai",
+      "emoji": "🎥",
+      "shirt": 3716773,
+      "hair": 2366746,
+      "female": true,
+      "zone": "video",
+      "slotId": "ban-4",
+      "desc": "Tạo video Hạ Vii theo trang phục đã lưu, ưu tiên chuẩn khuôn mặt và tóc búi thấp.",
+      "role": "Video Hạ Vii"
+    },
+    {
+      "id": "shorts-3d",
+      "name": "Tuấn Kiệt",
+      "emoji": "🧊",
+      "shirt": 5941734,
+      "hair": 4863016,
+      "female": false,
+      "zone": "video",
+      "slotId": "ban-5",
+      "desc": "Làm video shorts hoạt hình 3D dọc: nhân vật toon, phụ đề tiếng Việt, giọng đọc và nhạc nền.",
+      "role": "Shorts 3D"
+    },
+    {
+      "id": "bien-kich",
+      "name": "Phương Thảo",
+      "emoji": "✍️",
+      "shirt": 9816399,
+      "hair": 3352094,
+      "female": false,
+      "zone": "bien-kich",
+      "slotId": "ban-6",
+      "desc": "Viết kịch bản, lời thoại, caption, tiêu đề và hashtag. Không tự đăng khi Huy chưa duyệt.",
+      "role": "Biên kịch — Đăng bài"
+    },
+    {
+      "id": "bat-trend",
+      "name": "Gia Bảo",
+      "emoji": "🔥",
+      "shirt": 15889966,
+      "hair": 2103832,
+      "female": false,
+      "zone": "bat-trend",
+      "slotId": "ban-7",
+      "desc": "Tìm nhạc đang hot, điệu nhảy và mẫu video thời trang nữ đang lên, kèm link mẫu và gợi ý người làm.",
+      "role": "Bắt trend TikTok"
+    },
+    {
+      "id": "lap-trinh",
+      "name": "Quang Minh",
+      "emoji": "💻",
+      "shirt": 6583435,
+      "hair": 1513500,
+      "female": false,
+      "zone": "ky-thuat",
+      "slotId": "ban-8",
+      "desc": "Lập trình AI MUSE Studio theo từng phase, trình kế hoạch chờ Huy duyệt rồi mới code và test.",
+      "role": "Lập trình Studio"
+    }
+  ]
+}

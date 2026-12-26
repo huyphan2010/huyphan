@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "chains": [],
+  "schedules": [
+    {
+      "id": "sch-win",
+      "kind": "win-receive",
+      "time": "18:00",
+      "enabled": true,
+      "lastRunAt": null,
+      "lastRunDate": "",
+      "core": true
+    },
+    {
+      "id": "sch-trend",
+      "kind": "trend",
+      "time": "09:00",
+      "enabled": true,
+      "lastRunAt": "2026-12-25T02:05:41.897Z",
+      "lastRunDate": "2026-12-25",
+      "core": true
+    },
+    {
+      "id": "sch-script",
+      "kind": "script",
+      "time": "08:00",
+      "enabled": true,
+      "lastRunAt": "2026-12-25T02:05:41.897Z",
+      "lastRunDate": "2026-12-25",
+      "core": true
+    },
+    {
+      "id": "sch-health",
+      "kind": "health",
+      "time": "07:30",
+      "enabled": true,
+      "lastRunAt": "2026-12-25T02:05:41.897Z",
+      "lastRunDate": "2026-12-25",
+      "core": true
+    }
+  ],
+  "revenue": [],
+  "suggestions": [],
+  "notices": [
+    {
+      "at": "2026-12-22T03:13:51.863Z",
+      "text": "Lịch Kiểm tra sức khỏe app 07:30 bị lỡ, đã chạy bù khi mở app."
+    },
+    {
+      "at": "2026-12-23T01:36:17.571Z",
+      "text": "Lịch Phương Thảo viết kịch bản hằng ngày 08:00 bị lỡ, đã chạy bù khi mở app."
+    },
+    {
+      "at": "2026-12-23T01:36:17.571Z",
+      "text": "Lịch Kiểm tra sức khỏe app 07:30 bị lỡ, đã chạy bù khi mở app."
+    },
+    {
+      "at": "2026-12-24T05:58:15.553Z",
+      "text": "Lịch Gia Bảo gợi ý trend 09:00 bị lỡ, đã chạy bù khi mở app."
+    },
+    {
+      "at": "2026-12-24T05:58:15.553Z",
+      "text": "Lịch Phương Thảo viết kịch bản hằng ngày 08:00 bị lỡ, đã chạy bù khi mở app."
+    },
+    {
+      "at": "2026-12-24T05:58:15.553Z",
+      "text": "Lịch Kiểm tra sức khỏe app 07:30 bị lỡ, đã chạy bù khi mở app."
+    },
+    {
+      "at": "2026-12-25T02:05:41.897Z",
+      "text": "Lịch Phương Thảo viết kịch bản hằng ngày 08:00 bị lỡ, đã chạy bù khi mở app."
+    },
+    {
+      "at": "2026-12-25T02:05:41.897Z",
+      "text": "Lịch Kiểm tra sức khỏe app 07:30 bị lỡ, đã chạy bù khi mở app."
+    }
+  ],
+  "syncTelegram": {
+    "enabled": true,
+    "times": [
+      "16:30",
+      "23:00"
+    ],
+    "sentSlots": {
+      "2026-12-23 16:30": "2026-12-23T09:47:38.257Z",
+      "2026-12-24 16:30": "2026-12-24T09:30:28.043Z",
+      "2026-12-25 16:30": "2026-12-25T09:30:03.813Z"
+    },
+    "lastSentAt": "2026-12-25T09:30:03.813Z",
+    "lastSentSlot": "2026-12-25 16:30",
+    "lastError": "",
+    "lastErrorAt": null,
+    "lastTryAt": "2026-12-25T09:30:00.826Z"
+  },
+  "taskAutoReview": {
+    "enabled": true
+  },
+  "reviewLog": [],
+  "budget": {
+    "dailyLimitB": 0.025,
+    "usageByDate": {}
+  }
+}

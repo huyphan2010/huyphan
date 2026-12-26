@@ -1,0 +1,17 @@
+/* Nút Phase 7 trong topbar: không fixed, không bao giờ chồng taskbar/clock/nút khác (quy tắc Huy) */
+#p7-launch{background:#123c3a !important;color:#fff !important;border:2px solid #d9b45b !important;border-radius:999px;padding:9px 15px;font-weight:800;cursor:pointer;white-space:nowrap;box-shadow:0 5px 16px rgba(30,50,70,.25)}
+#p7-panel{position:fixed;inset:3vh 3vw;z-index:9999;background:#fffdf6;color:#17302e;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.45);display:none;flex-direction:column;overflow:hidden;font-family:system-ui,sans-serif}
+#p7-panel.open{display:flex}
+#p7-head{display:flex;align-items:center;gap:10px;padding:14px 18px;background:#123c3a;color:#fff}
+#p7-head h2{margin:0;font-size:20px;flex:1}
+#p7-tabs{display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px;background:#f3ead2}
+#p7-tabs button,.p7-btn{background:#fff;border:1px solid #cbb26a;border-radius:999px;padding:7px 13px;cursor:pointer;font-weight:600}
+#p7-tabs button.on{background:#d9b45b;color:#17302e}
+#p7-body{overflow:auto;padding:16px 18px;line-height:1.45}
+.p7-card{border:1px solid #e2d5ae;border-radius:14px;padding:12px 14px;margin:10px 0;background:#fff}
+.p7-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.p7-row input,.p7-row select{padding:8px;border:1px solid #cbb26a;border-radius:10px;min-width:0}
+.p7-muted{color:#5c6b68;font-size:13px}
+.p7-bar{height:14px;background:#eee3c2;border-radius:8px;overflow:hidden;min-width:120px;flex:1}
+.p7-bar i{display:block;height:100%;background:#2e8b7a}
+table.p7{border-collapse:collapse;width:100%}table.p7 td,table.p7 th{border-bottom:1px solid #eee3c2;padding:6px;text-align:left}

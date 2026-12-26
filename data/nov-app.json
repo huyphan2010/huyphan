@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "nov-my2io5zr-4cd90f",
+      "toolId": "motion-control",
+      "toolNo": 50,
+      "toolName": "Motion Control",
+      "kind": "video",
+      "modelIndex": 0,
+      "modelName": "SV57 Motion Thay nhân vật",
+      "server": "SV57",
+      "apiModel": "motion-thay-nguoi",
+      "params": {
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "n": 1
+      },
+      "uploadedFiles": {
+        "image_url": [
+          "nov-nov-my2io5zr-4cd90f-image_url-0.png"
+        ],
+        "video_url": [
+          "nov-nov-my2io5zr-4cd90f-video_url-0.mp4"
+        ]
+      },
+      "payload": {
+        "model": "motion-thay-nguoi",
+        "server": "sv57",
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "image_url": "https://nov.ai.vn/uploads/ai/inputs/acfd0bab-7061-472f-ba45-fbb9abd18c10/202612/903871a0-1985-464f-a958-57c2370a6ec6.png",
+        "video_url": "https://nov.ai.vn/uploads/ai/inputs/acfd0bab-7061-472f-ba45-fbb9abd18c10/202612/674219a4-4729-4e8e-919a-061e3ac58613.mp4"
+      },
+      "status": "error",
+      "progress": 3,
+      "providerJobId": null,
+      "idempotencyKey": "vpai-nov-nov-my2io5zr-4cd90f",
+      "attempt": 1,
+      "costCredit": 135,
+      "estimateSource": "kiem-ke-24-12-2026",
+      "refunded": null,
+      "error": "Nov AI lỗi HTTP 400: Lựa chọn \"Độ phân giải\" không hợp lệ",
+      "chargeText": "Chưa rõ đã trừ Credit chưa — bấm Thử lại: app gửi lại đúng mã chống trùng/job cũ nên không trừ trùng.",
+      "mediaId": null,
+      "filePath": "",
+      "outputText": "",
+      "createdAt": 1798174503600,
+      "startedAt": 1798174503600,
+      "finishedAt": 1798174503641,
+      "elapsedSec": 0
+    },
+    {
+      "id": "nov-my2inuxe-d694bf",
+      "toolId": "motion-control",
+      "toolNo": 50,
+      "toolName": "Motion Control",
+      "kind": "video",
+      "modelIndex": 0,
+      "modelName": "SV57 Motion Thay nhân vật",
+      "server": "SV57",
+      "apiModel": "motion-thay-nguoi",
+      "params": {
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "n": 1
+      },
+      "uploadedFiles": {
+        "image_url": [
+          "nov-nov-my2inuxe-d694bf-image_url-0.png"
+        ],
+        "video_url": [
+          "nov-nov-my2inuxe-d694bf-video_url-0.mp4"
+        ]
+      },
+      "payload": {
+        "model": "motion-thay-nguoi",
+        "server": "sv57",
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "image_url": "https://nov.ai.vn/uploads/ai/inputs/acfd0bab-7061-472f-ba45-fbb9abd18c10/202612/42fd68f4-080e-48b1-9ebe-133a0ce6e7e6.png",
+        "video_url": "https://nov.ai.vn/uploads/ai/inputs/acfd0bab-7061-472f-ba45-fbb9abd18c10/202612/31b2d02a-3c45-48b3-a672-5b5ab275a7e0.mp4"
+      },
+      "status": "error",
+      "progress": 3,
+      "providerJobId": null,
+      "idempotencyKey": "vpai-nov-nov-my2inuxe-d694bf",
+      "attempt": 1,
+      "costCredit": 135,
+      "estimateSource": "kiem-ke-24-12-2026",
+      "refunded": null,
+      "error": "Nov AI lỗi HTTP 400: Lựa chọn \"Độ phân giải\" không hợp lệ",
+      "chargeText": "Chưa rõ đã trừ Credit chưa — bấm Thử lại: app gửi lại đúng mã chống trùng/job cũ nên không trừ trùng.",
+      "mediaId": null,
+      "filePath": "",
+      "outputText": "",
+      "createdAt": 1798174489019,
+      "startedAt": 1798174489019,
+      "finishedAt": 1798174489070,
+      "elapsedSec": 0
+    }
+  ]
+}
